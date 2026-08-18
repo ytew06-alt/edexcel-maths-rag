@@ -1,0 +1,282 @@
+[
+  {
+    "query": "place value and writing numbers in words questions",
+    "expected": [
+      "10d44a750f417306"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "list all factors of a given number",
+    "expected": [
+      "64447c0e50009130"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "symmetry fractions and perimeter of composite shapes",
+    "expected": [
+      "a53bdebd996c427f"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "find next terms and nth term of linear sequence",
+    "expected": [
+      "92e6b0487d64b1c8"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "coordinates and area of quadrilateral on grid questions",
+    "expected": [
+      "a8c64bfde7763eb7"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "find exam questions on mode median and basic probability",
+    "expected": [
+      "33a892402e0c4466"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "ordering integers and basic operations with negative numbers",
+    "expected": [
+      "71f0f424aacd58c5"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate time duration and distance using average speed",
+    "expected": [
+      "080b0d0b251cc36e"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "simplify algebraic expressions and solve linear equations",
+    "expected": [
+      "2510c67002645594"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate angle in quadrilateral with identical isosceles triangles",
+    "expected": [
+      "f19ce03724347c4f"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate cost of pupil ticket given total price",
+    "expected": [
+      "1bbbffde7b5a52a5"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "probability questions involving coin flips and dice rolls",
+    "expected": [
+      "2ca4a630dc4aeb6f"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "ordering fractions and dividing fractions exam questions",
+    "expected": [
+      "48ba252181fbdbd8"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculator operations and rounding to significant figures",
+    "expected": [
+      "ccf7c621e7fbbd49"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "describe and perform geometric transformations on a grid",
+    "expected": [
+      "df372745cd91a10e"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "simplify expressions expand brackets factorise and substitution questions",
+    "expected": [
+      "98bfb95ab4a290c1"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate required score to increase mean of five tests",
+    "expected": [
+      "0fcd613e1acaf4d5"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "scale drawing of quadrilateral using bearings and lengths",
+    "expected": [
+      "2185c91263ea7179"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "find intersection and union of sets exam questions",
+    "expected": [
+      "99f28d6732b56a7c"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate percentage increase of a value",
+    "expected": [
+      "9b5639f0177b44f0"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate length of side using trigonometry or pythagoras",
+    "expected": [
+      "4b99037b7c97cf32"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate total surface area of an isosceles triangular prism",
+    "expected": [
+      "ffab50d560859452"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "draw linear inequalities and shade the feasible region",
+    "expected": [
+      "e54153d039a6d2e9"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "ordering numbers odd multiples and difference of integers",
+    "expected": [
+      "2ae7a1c2969299bd"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "probability likelihood words for picking counters from a set",
+    "expected": [
+      "6985ef72138c154c"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "rounding to nearest hundred and place value of digits",
+    "expected": [
+      "9853f7516edac96b"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "parts of a circle and sector area fraction",
+    "expected": [
+      "ba76e22733ddff95"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate area and coordinates of triangle on grid",
+    "expected": [
+      "d7c6c1640b8d92ad"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "find past exam questions on function machines and algebra",
+    "expected": [
+      "c03c0494ddb0346c"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate change from currency notes for petrol purchase",
+    "expected": [
+      "7a5026a8170a4c82"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "interpret bar charts and calculate percentages from data",
+    "expected": [
+      "1b18d742fd477114"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "linear sequence pattern sticks table nth term formula",
+    "expected": [
+      "41a7a823149e2a92"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate missing angle in geometry problem with triangles",
+    "expected": [
+      "f93c553f175465cb"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate cost and days using linear formula",
+    "expected": [
+      "2ff9daf9cabfe260"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "evaluate and rearrange linear expressions with two variables",
+    "expected": [
+      "6442a306dac9ffd7"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate percentage of population and convert to fraction decimal",
+    "expected": [
+      "2b9b7662577ff66b"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate travel time and distance using speed conversion",
+    "expected": [
+      "39b180a061610f91"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "calculate length of scale model using ratio conversion",
+    "expected": [
+      "cf58692685096ef0"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "mean range and median of four ordered integers",
+    "expected": [
+      "836aa2742827abf0"
+    ],
+    "source": "synthetic"
+  },
+  {
+    "query": "unitary method and percentage decrease exam questions",
+    "expected": [
+      "3c23c2d1fa4b253d"
+    ],
+    "source": "synthetic"
+  }
+]
