@@ -1,5 +1,5 @@
 from fastapi import FastAPI,HTTPException
-from search import load_vector_store,build_hybrid_retriever,search
+from .search import load_vector_store,build_hybrid_retriever,search,search_cached
 import os
 from contextlib import asynccontextmanager
 from fastapi.responses import FileResponse
@@ -11,7 +11,6 @@ from pydantic import BaseModel,Field
 state={}
 
 
-app=FastAPI()
 
 #a safe way to handle resources, so if I open something it will eventualyl close it
 #async part means u can run it alongisde other processess at the same time
@@ -23,7 +22,7 @@ async def lifespan(app:FastAPI):
     print("Loading vector store...")
     state["vector_store"] = load_vector_store()
     print("Building hybrid retriever...")
-    state["hybrid"] = build_hybrid_retriever(state["vector_store"], k=10)
+    state["hybrid"] = build_hybrid_retriever(state["vector_store"])
     print("Ready")
     #before yield everything like these above 5 lines executre as soon as server opens
     #yield then pauses eberything and keeps everything in memory
@@ -62,6 +61,8 @@ class SearchResponse(BaseModel):
     refused: bool
     reason: str | None = None
     filters_applied: dict = {}
+    filters_relaxed: bool = False
+    cached: bool = False
 
 
 #endpoint is essentially like a door
@@ -69,7 +70,7 @@ class SearchResponse(BaseModel):
 #for eh like is text is being received on the website etc
 #get and post are http methods, get is when user is asking for info like cloud asks ur server if its alive, and ur server replies with ok
 #post is for user to hand heavy data payload, and need to hand a JSON package validated with pydantic
-@app.post("/api/health")
+@app.get("/api/health")
 def health():
     #Render pings this to see if server alive
     vs=state.get("vector_store")
@@ -86,14 +87,14 @@ def api_search(req: SearchRequest):
     if "hybrid" not in state:
         raise HTTPException(status_code=503,detail="Still starting up")
     try:
-        return search(state["vector_store"],state["hybrid"],req.query,k=req.k)
+        return search_cached(state["vector_store"],state["hybrid"],req.query,k=req.k)
     except Exception as e:
         print(f"Search error: {e}")
         raise HTTPException(status_code=500,detail="Search failed")
 
 #we tell FastAPI if the users web browser requests a static URL, go to my own computers static folder and get the file out
 #post and get are dynamic, mount is static for files that dont change like database or html etc
-@app.mount("/static" , StaticFiles(directory="static"),name="static")
+app.mount("/static" , StaticFiles(directory="static"),name="static")
 
 #when a user visits root URL "/" then we send them the html file
 @app.get("/")

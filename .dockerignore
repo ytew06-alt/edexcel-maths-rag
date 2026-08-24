@@ -1,0 +1,27 @@
+# Virtual environments - the image builds its own
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Secrets - NEVER in an image
+.env
+config.py
+
+# Source PDFs - only needed for ingestion, which runs locally.
+# Also avoids shipping copyrighted papers inside a container image.
+papers/
+
+# Dev/test artifacts
+.pytest_cache/
+.git/
+.gitignore
+*.md
+diagnose.py
+eval_set.json
+results_*.json
+
+# OS noise
+.DS_Store
+Thumbs.db

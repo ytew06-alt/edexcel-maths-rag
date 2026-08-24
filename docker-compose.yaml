@@ -1,0 +1,37 @@
+services:
+
+  #FastAPI app
+  app:
+    build: .
+    env_file:
+      - .env
+    environment:
+      # "redis" resolves to the redis service below, via Docker's DNS.
+      # This is the whole reason services can find each other by name.
+      - REDIS_URL=redis://redis:6379
+      - ENABLE_RERANK=true
+    # NOTE: no "ports:" here. The app is NOT exposed to your machine -
+    # only nginx can reach it, over the internal Docker network. That's
+    # the security benefit of putting a proxy in front.
+    depends_on:
+      - redis
+
+  # --- Redis cache ---
+  redis:
+    image: redis:7-alpine        # official image, alpine = tiny
+    command: redis-server --maxmemory 128mb --maxmemory-policy allkeys-lru
+    # maxmemory caps RAM usage.
+    # allkeys-lru = when full, evict Least Recently Used keys. Exactly
+    # right for a cache: old unused entries go, hot ones stay.
+
+  # --- Nginx reverse proxy ---
+  nginx:
+    image: nginx:alpine
+    ports:
+      - "80:80"                  # the ONLY port exposed to your machine
+    volumes:
+      # :ro = read-only. Nginx never needs to modify these.
+      - ./nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./static:/usr/share/nginx/static:ro
+    depends_on:
+      - app

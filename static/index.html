@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Edexcel Question Search</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Edexcel Question Search</h1>
+    <p class="subtitle">
+      Semantic + keyword search across June 2014–2024 IGCSE Maths papers,
+      with linked mark schemes.
+    </p>
+  </header>
+
+  <main class="container">
+    <form id="search-form" class="search-form">
+      <input
+        type="text"
+        id="query"
+        placeholder="e.g. 5 mark questions on circle theorems"
+        autocomplete="off"
+      />
+      <button type="submit" id="submit">Search</button>
+    </form>
+
+    <div class="examples">
+      <span>Try:</span>
+      <button type="button" class="example">circle theorems</button>
+      <button type="button" class="example">simultaneous equations 2019</button>
+      <button type="button" class="example">3 marks histograms</button>
+    </div>
+
+    <div id="status" class="status"></div>
+    <section id="answer" class="answer"></section>
+    <section id="sources" class="sources"></section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

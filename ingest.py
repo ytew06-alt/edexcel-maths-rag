@@ -523,7 +523,7 @@ def answer_with_mark_scheme(vector_store,hybrid_retriever,query,k=3):
     result=answer_question(vector_store,hybrid_retriever,query,k=k)
     docs=full_retrieve(vector_store,hybrid_retriever,query,k=k)
 
-    for source,doc in zip(result["sources",docs]):
+    for source,doc in zip(result["sources"], docs):
         ms_text=get_mark_scheme_for(vector_store,doc)
         source["mark scheme"]=ms_text[:500] if ms_text else None
     
