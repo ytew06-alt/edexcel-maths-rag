@@ -73,7 +73,7 @@ Return only the rewritten search, nothing else."""
 
 def rewrite_query(query):
     #rewriting a failed query 
-    chain= get_llm | StrOutputParser()
+    chain= get_llm() | StrOutputParser()
     try:
         new_query=chain.invoke(REWRITE_PROMPT.format(query=query)).strip()
         new_query=new_query.strip('"\'')
@@ -90,18 +90,20 @@ def retrieve_once(vector_store, hybrid_retriever, query, k=5, fetch_k=30):
     effective_fetch=fetch_k*4 if filters else fetch_k
     #searches the chromaDB only using math concepts
     candidates = hybrid_retriever.invoke(cleaned_query)[:effective_fetch]
-    filters_relaxes=False
+    #filter out mark schemes 
+    candidates = [d for d in candidates if d.metadata.get("doc_type") == "question_paper"]
+    filters_relaxed=False
     if filters:
         #if filters exist, take every doc with exact filters match from candidates
         filtered=[
             d for d in candidates
             if all(d.metadata.get(key) == value for key, value in filters.items())
         ]
-    if filtered:
-        candidates=filtered
-    else:
-        filters_relaxed= True
-        candidates=candidates[:fetch_k]
+        if filtered:
+            candidates=filtered
+        else:
+            filters_relaxed= True
+            candidates=candidates[:fetch_k]
 
     #with our surviving documents we now rank these using cross encoder
     scored=rerank_with_scores(cleaned_query,candidates,top_k=k)
@@ -115,12 +117,26 @@ def agentic_search(vector_store,hybrid_retriever,query,k=5):
     curr_query=query
     best_docs=[]
     best_score=0.0
+    filtered=[]
+    SKIP_GRADE_THRESHOLD=3.0
 
     #agentic loop, it calls retrieve function above and extracts the raw docs from the scored results of the previous pipeline
     for attempt in range(MAX_RETRIES + 1):
         print(f"\nAttempt {attempt + 1}: {curr_query!r}")
         scored,filters,filters_relaxed=retrieve_once(vector_store,hybrid_retriever,curr_query,k=k)
         docs=[doc for doc, _ in scored]
+
+        #if the top results from retrieval are all above grade thresho;d
+        #retrieval worked and dont need to grade skip tp generation
+        if scored and scored[0][1] > SKIP_GRADE_THRESHOLD:
+            trace.append({
+                "step": "decision",
+                "action": "skip_grading",
+                "reason": f"top score {scored[0][1]:.2f} > {SKIP_GRADE_THRESHOLD}",
+            })
+            best_dcos=docs
+            break
+        relevant,score=grade_documents_batched(curr_query,docs)
         #if the database did not retireve ANY documents
         #we rewrite the query asking the LLM to fix it, and then skips the loop and tries again
         if not docs:
@@ -147,8 +163,8 @@ def agentic_search(vector_store,hybrid_retriever,query,k=5):
             best_score=score
             best_docs=relevant_docs
         if score >= PASS_THRESHOLD:
-            trace.append({trace.append({"step": "decision", "action": "proceed",
-                          "reason": f"score {score:.2f} >= {PASS_THRESHOLD}"})})
+            trace.append({"step": "decision", "action": "proceed",
+                          "reason": f"score {score:.2f} >= {PASS_THRESHOLD}"})
             break
         #if the score is still bad we have a retry left so we can rewrite again
         #if no retries left we log that we give up

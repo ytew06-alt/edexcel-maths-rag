@@ -3,6 +3,7 @@ services:
   #FastAPI app
   app:
     build: .
+    command: uvicorn src.rag_project.main:app --host 0.0.0.0 --port 8000 --reload
     env_file:
       - .env
     environment:
@@ -10,9 +11,14 @@ services:
       # This is the whole reason services can find each other by name.
       - REDIS_URL=redis://redis:6379
       - ENABLE_RERANK=true
+    #volumes means i can make changes to my code and dont have to build the entire docker container again
+    volumes:
+      - ./src:/app/src
+      - ./static:/app/static
     # NOTE: no "ports:" here. The app is NOT exposed to your machine -
     # only nginx can reach it, over the internal Docker network. That's
     # the security benefit of putting a proxy in front.
+    
     depends_on:
       - redis
 

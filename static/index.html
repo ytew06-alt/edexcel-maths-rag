@@ -7,11 +7,11 @@
   <link rel="stylesheet" href="/static/style.css" />
 </head>
 <body>
-  <header class="header">
-    <h1>Edexcel Question Search</h1>
+    <header class="header">
+    <h1>Find any past paper question<br><span class="accent">in seconds</span></h1>
     <p class="subtitle">
-      Semantic + keyword search across June 2014–2024 IGCSE Maths papers,
-      with linked mark schemes.
+      Search 11 years of Edexcel IGCSE Maths papers by topic, marks, or year.
+      Every result comes with its mark scheme.
     </p>
   </header>
 
@@ -20,17 +20,23 @@
       <input
         type="text"
         id="query"
-        placeholder="e.g. 5 mark questions on circle theorems"
+        placeholder="Try: circle theorems, or 5 mark questions from 2019"
         autocomplete="off"
       />
       <button type="submit" id="submit">Search</button>
     </form>
 
+    <div class="filter-hints">
+      <span class="hint"><strong>Topic</strong> circle theorems</span>
+      <span class="hint"><strong>Marks</strong> 5 mark questions</span>
+      <span class="hint"><strong>Year</strong> from 2019</span>
+    </div>
+
     <div class="examples">
       <span>Try:</span>
       <button type="button" class="example">circle theorems</button>
-      <button type="button" class="example">simultaneous equations 2019</button>
-      <button type="button" class="example">3 marks histograms</button>
+      <button type="button" class="example">5 mark questions from 2019</button>
+      <button type="button" class="example">histograms</button>
     </div>
 
     <div id="status" class="status"></div>

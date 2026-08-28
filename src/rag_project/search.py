@@ -87,6 +87,15 @@ def search_cached(vector_store, hybrid_retriever, query, k=5):
 
     return result
 
+def clean_for_display(text):
+    #removes the dots and things ruining formatting
+    import re
+    #turns 5 or more consectuive dots collapse
+    text=re.sub()
+    text = re.sub(r"\.{5,}", " ______ ", text)
+    # Collapse the rest of the blamk lines
+    text = re.sub(r"\n\s*\n\s*\n+", "\n\n", text)
+    return text.strip()
 
 _reranker = None
 
@@ -290,6 +299,7 @@ def search(vector_store,hybrid_retriever,query,k=5,fetch_k=30,include_mark_schem
             "relevance": round(score, 3),
             "question_text": doc.page_content,
             "mark_scheme": None,
+            "image_path": meta.get("image_path") or None,
 
         }
         if include_mark_scheme:

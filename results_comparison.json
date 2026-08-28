@@ -53,7 +53,20 @@
       "5": 0.925,
       "10": 0.975
     },
-    "mrr": 0.7941964285714286,
+    "mrr": 0.7989583333333333,
+    "failures": [
+      "evaluate and rearrange linear expressions with two variables"
+    ]
+  },
+  {
+    "label": "6. + agentic CRAG",
+    "recall": {
+      "1": 0.75,
+      "3": 0.875,
+      "5": 0.95,
+      "10": 0.975
+    },
+    "mrr": 0.8260416666666666,
     "failures": [
       "evaluate and rearrange linear expressions with two variables"
     ]

@@ -1,10 +1,12 @@
 from fastapi import FastAPI,HTTPException
-from .search import load_vector_store,build_hybrid_retriever,search,search_cached
+from .search import load_vector_store, build_hybrid_retriever, search_cached
+from .agentic import agentic_search
 import os
 from contextlib import asynccontextmanager
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel,Field
+from typing import List, Dict, Any, Optional
 
 #state holds the global application state, so heavy things like VectorDB and BM26 index in memory
 #so user can use them without reloading
@@ -23,6 +25,17 @@ async def lifespan(app:FastAPI):
     state["vector_store"] = load_vector_store()
     print("Building hybrid retriever...")
     state["hybrid"] = build_hybrid_retriever(state["vector_store"])
+    #a dummy query so model loads fast on first actual user query cuz no initialisation
+    print("Booting up...")
+    try:
+        from .search import rerank_with_scores
+        docs = state["hybrid"].invoke("algebra")[:3]
+        rerank_with_scores("algebra", docs, top_k=3)
+        print("Warm")
+    except Exception as e:
+        print(f"Warmup skipped: {e}")
+        
+
     print("Ready")
     #before yield everything like these above 5 lines executre as soon as server opens
     #yield then pauses eberything and keeps everything in memory
@@ -54,12 +67,15 @@ class Source(BaseModel):
     relevance: float
     question_text: str
     mark_scheme: str | None = None
+    image_path: str | None = None
 
 class SearchResponse(BaseModel):
     answer: str
-    sources: list[Source]
+    sources:List[Dict[str,Any]]
     refused: bool
     reason: str | None = None
+    trace: Optional[List[Dict[str,Any]]]=None
+    attempts: Optional[int] = None
     filters_applied: dict = {}
     filters_relaxed: bool = False
     cached: bool = False
@@ -87,7 +103,12 @@ def api_search(req: SearchRequest):
     if "hybrid" not in state:
         raise HTTPException(status_code=503,detail="Still starting up")
     try:
-        return search_cached(state["vector_store"],state["hybrid"],req.query,k=req.k)
+        return agentic_search(
+            state["vector_store"], 
+            state["hybrid"], 
+            req.query, 
+            k=req.k
+        )
     except Exception as e:
         print(f"Search error: {e}")
         raise HTTPException(status_code=500,detail="Search failed")

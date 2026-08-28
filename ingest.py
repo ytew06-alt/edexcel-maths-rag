@@ -4,7 +4,6 @@ from langchain_core.documents import Document #document is LangChain data contai
 from langchain_text_splitters import RecursiveCharacterTextSplitter #splits text smartly to not cut out sentences
 from langchain_chroma import Chroma #our vector database stored locally on the harddrive
 from langchain_google_genai import GoogleGenerativeAIEmbeddings #numbers that represent the documents/chunks
-from config import GEMINI_API_KEY
 import shutil
 import re
 import hashlib
@@ -16,19 +15,22 @@ from langchain_community.retrievers import BM25Retriever
 from langchain_classic.retrievers import EnsembleRetriever
 from langchain_google_genai import ChatGoogleGenerativeAI
 from sentence_transformers import CrossEncoder
+from dotenv import load_dotenv
+from src.rag_project.agentic import agentic_search
+import pymupdf
+import os
 
-#removed pymupdf saves RAM
+load_dotenv()
+
 #Cross encoder needs 90MB RAM using pytorch, this varibale lets us turn it on and off
 
-os.environ['GOOGLE_API_KEY'] = GEMINI_API_KEY
 
-# All your files are the same paper tier and it isn't encoded in the
-# filename ("June 2018 QP.pdf"), so it's set once here instead of parsed.
-# If you ever add a second tier, this becomes the thing to change.
+
 PAPER_CODE = "1H"
 BATCH_SIZE = 25
 EMBED_RPM_LIMIT=100
 SAFETY_MARGIN=25
+IMAGE_DIR="static/question_images"
 
 NOISE_PATTERNS=[
     r"DO NOT WRITE IN THIS AREA",
@@ -38,6 +40,66 @@ NOISE_PATTERNS=[
     r"\bTurn over\b",
 
 ]
+
+def extract_question_image(pdf_path, question_text, q_num, chunk_id, year):
+    #renders the area of the page thatcontains the question as a png
+    #returns the path to the image or none if there is no image
+
+    os.makedirs(IMAGE_DIR,exist_ok=True)
+    out_name=f"{year}_Q{q_num}_{chunk_id}.png"
+    #combines foder path and file name inot the final destination of where filew is saved
+    out_path=os.path.join(IMAGE_DIR,out_name)
+
+    #if image is alreafy extracted in a previous runm we skip generating it and use the already genersted one
+    if os.path.exists(out_path):
+        return f"/static/question_images/{out_name}"
+    #opens the pdf to physicall search for the image
+    doc=pymupdf.open(pdf_path)
+
+    #takes the questin text and splits it into llines and filters out useliess lines
+    #keeps lines why 20 characters only
+    #takes the first 60 cgaracters from these lines whihc is unique
+    #then we can search using those chars and take a pciture of the question accordingly
+    #with our normal database retrieval we wud search best matching question, ie whihc quesiton matters
+    #here we need to actually locate its position in the pdf ie where the question is drawn from
+    lines =[l.strip() for l in question_text.split("\n") if len(l.strip())>20]
+    if not lines:
+        doc.close()
+        return None
+    search_text=lines[0][:60]
+    #loops thru every page in the PDF
+    for page_num in range(len(doc)):
+
+        page=doc[page_num]
+        #asks pymupdf to find the pixel coordinates of my text on this page
+        hits=page.search_for(search_text)
+        if not hits:
+            #skip to next page
+            continue
+        #the y coordinate pixel where the top of the text is, 10 gives the sreenshot some extra space
+        start_y=hits[0].y0 - 10
+        #look for end of the question
+        end_marker=page.search_for(f"(Total for Question {q_num}")
+        if end_marker:
+            end_y=end_marker[0].y1 + 10
+        else:
+            #if the question oges to another page then take look till the end of this page
+            end_y=page.rect.height
+
+        #taking the screenshot
+        #this takes the rectangle box where the sc will be
+        clip= pymupdf.Rect(0,start_y,page.rect.width,end_y)
+        #prob took sc some random text so thats ignored
+        if clip.height < 60:
+            continue
+        #the actual screenshot
+        pix=page.get_pixmap(clip=clip,dpi=150)
+        #save to our path
+        pix.save(out_path)
+    doc.close()
+    return f"/static/question_images/{out_name}"
+
+
 
 def clean_text(text):
     for pattern in NOISE_PATTERNS:
@@ -105,7 +167,8 @@ def process_edexcel_pdf(pdf_path, year, paper_code, doc_type):
         question_text=question_text.strip()
         if not question_text:
             continue
-
+        chunk_id=make_chunk_id(paper_code,source_file,q_num)
+        image_path=extract_question_image(pdf_path,question_text,q_num,chunk_id,year)
         #packages each question text into a LangChain Document and stores in chunks with metadata
         chunks.append(Document(
             page_content=question_text,
@@ -118,6 +181,7 @@ def process_edexcel_pdf(pdf_path, year, paper_code, doc_type):
                 "question_number": q_num,
                 "marks": marks,
                 "chunk_id": make_chunk_id(paper_code, source_file, q_num),
+                "image_path": image_path or "",
             }
         ))
 
@@ -451,6 +515,7 @@ def rerank(query,docs,top_k=10):
 def full_retrieve(vector_store,hybrid_retriever,query,k=10,fetch_k=30):
     cleaned_query,filters=extract_filters(query)
     candidates= hybrid_retriever.invoke(cleaned_query)[:fetch_k]
+    candidates = [d for d in candidates if d.metadata.get("doc_type") == "question_paper"]
     #Ensemble retriver is the function that combines BM25 and
     #It doesnt support ChromaDB filters so we get top 30 queries manuallt\y that match the metadata
     #and then we chop it down to top 10
@@ -500,12 +565,12 @@ def answer_question(vector_store,hybrid_retriever,query,k=5):
             "sources": [],
         }
     #temperature 0 meand no creativity only factual and mathematical
-    llm=ChatGoogleGenerativeAI(model="gemini-3.1-flash-lite",temperature=0)
+    llm=ChatGoogleGenerativeAI(model="gemini-3.1-flash-lite",temperature=0) | StrOutputParser()
     prompt=ANSWER_PROMPT.format(context=format_context(docs),question=query)
-    response = llm.invoke(prompt)
+    response_text = llm.invoke(prompt)
 
     return {
-        "answer": response.content,
+        "answer": response_text,
         "sources": [
             {
                 "year": d.metadata["year"],
@@ -525,7 +590,7 @@ def answer_with_mark_scheme(vector_store,hybrid_retriever,query,k=3):
 
     for source,doc in zip(result["sources"], docs):
         ms_text=get_mark_scheme_for(vector_store,doc)
-        source["mark scheme"]=ms_text[:500] if ms_text else None
+        source["mark_scheme"]=ms_text[:500] if ms_text else None
     
     return result
     
@@ -546,27 +611,50 @@ if __name__ == "__main__":
     print("Building hybrid retriever...")
     hybrid = build_hybrid_retriever(vector_store, k=10)
 
-    # results = [
-    #     evaluate(lambda q, k: vector_store.similarity_search(q, k=k),
-    #              label="1. baseline (dense)"),
-    #     evaluate(lambda q, k: hybrid.invoke(q)[:k],
-    #              label="2. + hybrid BM25"),
-    #     evaluate(lambda q, k: filtered_retrieve(vector_store, q, k),
-    #              label="3. + metadata filter"),
-    #     evaluate(lambda q, k: rerank(q, vector_store.similarity_search(q, k=30), top_k=k),
-    #              label="4. + rerank"),
-    #     evaluate(lambda q, k: full_retrieve(vector_store, hybrid, q, k, fetch_k=30),
-    #              label="5. full stack"),
-    # ]
+    # Wrapper to make the agent's output readable by the evaluate() function
+    def agentic_eval_wrapper(query, k):
+        # Run your Corrective RAG loop
+        result = agentic_search(vector_store, hybrid, query, k=k)
+        
+        # evaluate() expects objects with a metadata dictionary. 
+        # We create a quick dummy class to hold the chunk_ids for the test.
+        class DummyDoc:
+            def __init__(self, chunk_id):
+                self.metadata = {"chunk_id": chunk_id}
+                
+        return [DummyDoc(source["chunk_id"]) for source in result["sources"]]
 
-    # with open("results_comparison.json", "w") as f:
-    #     json.dump(results, f, indent=2)
+    # Run the evaluations
+    print("\nRunning evaluations... (This may take a few minutes due to AI grading)")
+    results = [
+        evaluate(lambda q, k: vector_store.similarity_search(q, k=k),
+                 label="1. baseline (dense)"),
+        evaluate(lambda q, k: hybrid.invoke(q)[:k],
+                 label="2. + hybrid BM25"),
+        evaluate(lambda q, k: filtered_retrieve(vector_store, q, k),
+                 label="3. + metadata filter"),
+        evaluate(lambda q, k: rerank(q, vector_store.similarity_search(q, k=30), top_k=k),
+                 label="4. + rerank"),
+        evaluate(lambda q, k: full_retrieve(vector_store, hybrid, q, k, fetch_k=30),
+                 label="5. full stack"),
+        evaluate(agentic_eval_wrapper, 
+                 label="6. + agentic CRAG"),
+    ]
 
-    # print("\n\nSUMMARY")
-    # print(f"{'strategy':<28} {'r@1':>6} {'r@5':>6} {'MRR':>6}")
-    # for r in results:
-    #     print(f"{r['label']:<28} {r['recall'][1]:>6.3f} {r['recall'][5]:>6.3f} {r['mrr']:>6.3f}")
-    
+    # Save the accuracy numbers to your hard drive
+    with open("results_comparison.json", "w") as f:
+        json.dump(results, f, indent=2)
+    print("\nResults saved to results_comparison.json!")
+
+    # Print the final comparison table!
+    print("\n\nSUMMARY TABLE")
+    print(f"{'Strategy':<28} {'Recall@1':>8} {'Recall@5':>8} {'MRR':>8}")
+    print("-" * 55)
+    for r in results:
+        # Some values might be stored as strings if they are dict keys, so we format them carefully
+        r1 = r['recall'].get(1, r['recall'].get('1', 0.0))
+        r5 = r['recall'].get(5, r['recall'].get('5', 0.0))
+        print(f"{r['label']:<28} {r1:>8.3f} {r5:>8.3f} {r['mrr']:>8.3f}")
     # ==========================================
     # NEW PHASE 6 ADDITION: Test Generation & Refusal
     # ==========================================

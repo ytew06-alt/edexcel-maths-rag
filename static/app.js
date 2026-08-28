@@ -1,3 +1,4 @@
+
 const form=document.getElementById("search-form"); //waits for user to press enter and is wrapped around search bar
 const input = document.getElementById("query");//reads the user input
 const button=document.getElementById("submit"); //the physical button that gets disabled to click once clicked
@@ -12,6 +13,8 @@ form.addEventListener("submit", async (e) => {
     if(!query){return;}
 
     button.disabled=true;
+    input.disabled=true; //no input allowed once search is happeniong
+    input.blur(); //removes the cursor
     status.textContent="Searching...";
     status.className="status loading";
     //these two remove the previous answers in the boxes so they are emoty
@@ -42,6 +45,9 @@ form.addEventListener("submit", async (e) => {
         //after process finishes fail or not the button can now be pressed
     } finally{
         button.disabled= false;
+        input.disabled=false;
+        document.querySelectorAll('.example').forEach(el => el.disabled = false);
+        input.focus();
     }
 });
 
@@ -117,7 +123,18 @@ function buildSourceCard(source){
   body.className = 'source-body';
 
   body.appendChild(sectionLabel('Question'));
+  if(source.image_path){
+    const img=document.createElement('img')
+    img.className='question_image';
+    img_src=source.image_path
+    img.alt= 'June ' + source.year + ' Question ' + source.question_number;
+    //means image doesnt load until we scrol into view
+    img.loading=lazy;
+    body.appendChild(img);
+  }
+  else{
   body.appendChild(codeBlock(source.question_text));
+  }
 
   if (source.mark_scheme) {
     body.appendChild(sectionLabel('Mark scheme'));

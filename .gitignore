@@ -4,3 +4,5 @@ __pycache__/
 *.pyc
 chroma_db/
 papers/
+chroma_db/
+static/question_images/
