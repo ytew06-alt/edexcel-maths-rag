@@ -278,5 +278,124 @@
       "3c23c2d1fa4b253d"
     ],
     "source": "synthetic"
+  },
+  {
+    "query": "5 mark questions from 2019",
+    "expected": [
+      "326922f5446ebaab",
+      "ee4d878a8e775ca4",
+      "b928229cf5190b63",
+      "8f02fff82826860d"
+    ],
+    "source": "manual"
+  },
+  {
+    "query": "3 mark questions from 2022",
+    "expected": [
+      "f5b9e5fc3fd0a24a",
+      "e73fc24b120681cf",
+      "7e40c2ece629451a",
+      "21a3b9f4b8493409",
+      "025047267f4b5d4f"
+    ],
+    "source": "manual"
+  },
+  {
+    "query": "questions from 2015 worth 4 marks",
+    "expected": [
+      "2ae7a1c2969299bd",
+      "ba76e22733ddff95",
+      "2ff9daf9cabfe260",
+      "836aa2742827abf0",
+      "6aa19af590e09b17"
+    ],
+    "source": "manual"
+  },
+  {
+    "query": "probability questions from 2021",
+    "expected": [
+      "97faf21f7aa0f5e7",
+      "68b1da42829c0f13",
+      "3793d366dd99d4d5",
+      "8d942337b6d1fb34",
+      "1ef19c5e3febb1f4",
+      "21fde492615ae0bc",
+      "e9eef5786fc47e09",
+      "a6b9f48acc08371e",
+      "6c5437a028e63705",
+      "a268322c44eb8b59",
+      "96ad2fb49295a6df",
+      "d1fb4ebd01d20b98",
+      "417d752d6d9382a1",
+      "df796e943f3e4118",
+      "2807c420498eda1a",
+      "79aef4417b1f71ba",
+      "a1992b4025bb1efa",
+      "c7f4d329d99e7e10",
+      "af32be7f1d8f2058",
+      "3bed5208a5b68e7e",
+      "b3f8094b507c4e23",
+      "4a5e17d2b7111410",
+      "4425f4af976046f4",
+      "ecaace456a48025a",
+      "808c0e6d07c31077"
+    ],
+    "source": "manual"
+  },
+  {
+    "query": "2018 questions about angles",
+    "expected": [
+      "c57dce7df8d7fef9",
+      "019b0de884308e85",
+      "e8355872c6a1efaa",
+      "4ce5ad7d86e30c8c",
+      "8206463564e2887f",
+      "b5dfce16e43fd5dd",
+      "bbd44d0f89215ebe",
+      "00909567201970de",
+      "59c5d2f8305c75e4",
+      "ab41fa220b8a7678",
+      "72b9adbe9e9ea703",
+      "da47feb148227c9e",
+      "34f4020b9300f43a",
+      "2540ebd3d89bd2b7",
+      "3fba04cdf70161a2",
+      "0ee045857579af58",
+      "17553a539813413d",
+      "4d0a256141ae2a6c",
+      "eadee2e140031704",
+      "16d2f9dd6aa2b186",
+      "50f4eff697186009"
+    ],
+    "source": "manual"
+  },
+  {
+    "query": "6 mark questions",
+    "expected": [
+      "10d44a750f417306",
+      "2ca4a630dc4aeb6f",
+      "98bfb95ab4a290c1",
+      "1b18d742fd477114",
+      "6442a306dac9ffd7",
+      "8f43c65cd9f37ece",
+      "86422b47027179cc",
+      "54a0efd1f1bfdfea",
+      "5efe9482049717a8",
+      "f0d5f979effc6e4e",
+      "5a222b0998a2a5d1",
+      "63ab7dd8e431106a",
+      "0bb11ff0b8478b65",
+      "8206463564e2887f",
+      "50f4eff697186009",
+      "0add4b33aac51501",
+      "4f5ba452d7820a58",
+      "02335e4d75c57321",
+      "3bed5208a5b68e7e",
+      "48e486082a807763",
+      "ea8853c6337a4ed4",
+      "e003295988c8824b",
+      "cccb74b57a8e1d29"
+    ],
+    "source": "manual"
   }
 ]

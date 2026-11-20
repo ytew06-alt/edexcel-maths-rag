@@ -529,6 +529,7 @@ body {
   margin: 10px 0 0;
 }
 
+.image-wrapper{position: relative;}
 
 .question-image{
   width: 100%;
@@ -538,6 +539,11 @@ body {
   display: block;
 
 }
+.image-wrapper .copy{
+  text-decoration: none;
+  line-height:1.6;
+}
+.image-wrapper:hover .copy{opacity: 1;}
 
 /* ---------- accessibility ---------- */
 

@@ -1,7 +1,7 @@
 [project]
 name = "rag-project"
 version = "0.1.0"
-description = "Add your description here"
+description = "Edexcel IGCSE Mathematics Past Paper Search with Agentic Corrective RAG"
 readme = "README.md"
 authors = [
     { name = "Muhammad Umer Malik", email = "umer901@gmail.com" }
@@ -18,12 +18,10 @@ dependencies = [
     "pymupdf>=1.28.2",
     "python-dotenv>=1.2.3",
     "rank-bm25>=0.2.2",
+    "redis>=5.0.0",
     "sentence-transformers>=5.7.0",
     "uvicorn>=0.52.3",
 ]
-
-[project.scripts]
-rag-project = "rag_project:main"
 
 [build-system]
 requires = ["uv_build>=0.12.3,<0.13.0"]

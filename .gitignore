@@ -1,8 +1,24 @@
-config.py
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment secrets
 .env
+.env.local
+
+# Python cache
 __pycache__/
-*.pyc
-chroma_db/
+*.py[cod]
+*$py.class
+*.pytest_cache/
+
+# Local configuration
+config.py
+
+# Source exam PDFs (copyrighted / large)
 papers/
-chroma_db/
+
+# Generated screenshots
 static/question_images/
+static/ms_images/

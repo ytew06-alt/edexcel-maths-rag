@@ -19,6 +19,8 @@ from dotenv import load_dotenv
 from src.rag_project.agentic import agentic_search
 import pymupdf
 import os
+import io
+from PIL import Image
 
 load_dotenv()
 
@@ -67,6 +69,8 @@ def extract_question_image(pdf_path, question_text, q_num, chunk_id, year):
         doc.close()
         return None
     search_text=lines[0][:60]
+    #is an image saved flag
+    saved=False
     #loops thru every page in the PDF
     for page_num in range(len(doc)):
 
@@ -96,7 +100,11 @@ def extract_question_image(pdf_path, question_text, q_num, chunk_id, year):
         pix=page.get_pixmap(clip=clip,dpi=150)
         #save to our path
         pix.save(out_path)
+        saved=True
+        break
     doc.close()
+    if not saved:
+        return None
     return f"/static/question_images/{out_name}"
 
 
@@ -222,45 +230,149 @@ def parse_filename(filename):
         "doc_type": "mark_scheme" if match.group("type").upper() == "MS" else "question_paper",
     }
 
+#looks for the question number on the left margin instead of the entire page since for Q12, 12 cud also be in the question itself
+def find_question_rows(doc,q_num,left_col_fraction=0.15):
+    #hold page num and Y coordinates of question
+    start=None
+    end=None
+    #for every mark scheme
+    for page_idx in range(len(doc)):
+        page=doc[page_idx]
+        #left col fraction tells to look only at first 15% of the page width ie left margin
+        #limit is that boundary line
+        limit=page.rect.width * left_col_fraction
+        #grabs every word and its coordinates
+        for w in page.get_text("words"):
+            #x0 is how far left,y0 how far down, word is actual text
+            x0,y0,word=w[0],w[1],w[4]
+            if x0>limit:
+                continue
+            if start is None and word==str(q_num):
+                start=(page_idx,y0)
+            #to see where word ends we check till next q_num
+            elif start is not None and word==str(q_num+1):
+                end=(page_idx,y0)
+                break
+        if end:
+            break
+    if start is None:
+        return None
+    #edge case if we are on last question there is no next question
+    #so end is bottom of the page
+    if end is None:
+        last_page=len(doc)-1
+        end=(last_page,doc[last_page].rect.height)
+    #returns start and end coordinates of each question
+    return start[0],start[1],end[0],end[1]
+
+#this function lets us take and glue two screenshots together if question starts and ends on a different page 
+def render_region(doc, start_page, start_y, end_page, end_y, out_path, dpi=150):
+    images=[]
+    #loops thru the pages where this answer exists
+    for page_idx in range(start_page,end_page+1):
+        page=doc[page_idx]
+        #if first page of the answer start at start else if on second page of answer then start at 0
+        top = start_y if page_idx == start_page else 0
+        #reverse logic applied for end
+        bottom = end_y if page_idx == end_page else page.rect.height
+        #provide 6 pixel padding so we dont slice thing in half
+        top = max(0,top-6)
+        bottom= min(page.rect.height,bottom+6)
+        #very small box is probably a mistake or blank so skip
+        if bottom-top<20:
+            continue
+        #generates the box of the iage
+        clip=pymupdf.Rect(0,top,page.rect.width,bottom)
+        #takes the screenshot and converts into t PNG
+        pix=page.get_pixmap(clip=clip,dpi=dpi)
+        images.append(Image.open(io.BytesIO(pix.tobytes("png"))))
+    if not images:
+        return False
+    #if one image no gluing needed we are done, save and exit
+    if len(images)==1:
+        images[0].save(out_path)
+        return True
+    #to glue the two images we create a blank white canvas of that size
+    total_height=sum(im.height for im in images)
+    total_width=max(im.width for im in images)
+    combined=Image.new("RGB",(total_width,total_height),"white")
+
+    y_offset=0
+    for im in images:
+        #paste the first image then moves the cursor down for the second image
+        combined.paste(im,(0,y_offset))
+        y_offset+=im.height
+    combined.save(out_path)
+    return True
+        
+
 
 MS_QUESTION_START= re.compile(r"^\s*(\d{1,2})\s+", re.MULTILINE)
-
+MS_IMAGE_DIR="static/ms_images"
 def process_mark_scheme(pdf_path,meta):
+    #creats dir for ms images
+    os.makedirs(MS_IMAGE_DIR,exist_ok=True)
+    
     doc=pymupdf.open(pdf_path)
-    full_text=""
-    #from each page in the doc, clean the text and add to full text
-    for page_num in range(len(doc)):
-        full_text+= clean_text(doc[page_num].get_text("text")) + "\n"
-    doc.close()
-    #looks for everything in the doc that is the start of a question and saves into list
-    matches=list(MS_QUESTION_START.finditer(full_text))
+    source_file=os.path.basename(pdf_path)
     chunks=[]
-
-    #loops thru every question, enumerate gives is an index i to track num of iters
-    for i, match in enumerate(matches):
-        q_num=int(match.group(1))
-        # checks the number climbs by exactly 1 each time - catches stray
-        # numbers inside working, which aren't real question starts
-        if chunks and q_num != chunks[-1].metadata["question_number"] + 1:
+    #non exisiting qnums are skipped
+    for q_num in range(1,41):
+        region=find_question_rows(doc,q_num)
+        if region is None:
             continue
-        start=match.start() #character where current q begins
-        # to get the end of a question we look at when the next question starts
-        # if its the last question then we copy everything till that point
-        end = matches[i + 1].start() if i + 1 < len(matches) else len(full_text)
+        start_page,start_y,end_page,end_y=region
+        chunk_id = make_chunk_id(meta["paper_code"], source_file, q_num)
+        image_name = f"ms_{meta['year']}_Q{q_num}_{chunk_id}.png"
+        image_path = os.path.join(MS_IMAGE_DIR, image_name)
 
-        text=full_text[start:end].strip()
-        if not text:
-            continue
-        #fresh copy of metadata 
-        chunk_meta=dict(meta)
-        chunk_meta["question_number"]=q_num
-        chunk_meta["chunk_id"] = make_chunk_id(
-            meta["paper_code"], os.path.basename(pdf_path), q_num
-        )
-        
-        chunks.append(Document(page_content=text,metadata=chunk_meta))
+        if not os.path.exists(image_path):
+            ok = render_region(doc, start_page, start_y, end_page, end_y, image_path)
+            if not ok:
+                continue
 
+        chunk_meta = dict(meta)
+        chunk_meta["question_number"] = q_num
+        chunk_meta["chunk_id"] = chunk_id
+        chunk_meta["image_path"] = f"/static/ms_images/{image_name}"
+
+        # Minimal placeholder text - never displayed, never embedded for search
+        chunks.append(Document(
+            page_content=f"Mark scheme for June {meta['year']} Question {q_num}",
+            metadata=chunk_meta,
+        ))
+
+    doc.close()
+    print(f"  {source_file}: {len(chunks)} mark scheme images")
     return chunks
+
+
+
+    # #loops thru every question, enumerate gives is an index i to track num of iters
+    # for i, match in enumerate(matches):
+    #     q_num=int(match.group(1))
+    #     # checks the number climbs by exactly 1 each time - catches stray
+    #     # numbers inside working, which aren't real question starts
+    #     if chunks and q_num != chunks[-1].metadata["question_number"] + 1:
+    #         continue
+    #     start=match.start() #character where current q begins
+    #     # to get the end of a question we look at when the next question starts
+    #     # if its the last question then we copy everything till that point
+    #     end = matches[i + 1].start() if i + 1 < len(matches) else len(full_text)
+
+    #     text=full_text[start:end].strip()
+    #     if not text:
+    #         continue
+    #     #fresh copy of metadata 
+    #     chunk_meta=dict(meta)
+    #     chunk_meta["question_number"]=q_num
+    #     chunk_meta["chunk_id"] = make_chunk_id(
+    #         meta["paper_code"], os.path.basename(pdf_path), q_num
+    #     )
+        
+    #     chunks.append(Document(page_content=text,metadata=chunk_meta))
+
+    # return chunks
 
 #only uploads brand new items in the database, loops thru all extracted chunks and if it already exists its discarded
 #process 50 chunks at a time and no repeats
@@ -339,22 +451,21 @@ def ingest_folder(folder="./papers",persist_directory="./chroma_db"):
     return vector_store
 
         
-#get answer for corresponding question
-def get_mark_scheme_for(vector_store,question_doc):
-    meta=question_doc.metadata
+#get answer for corresponding question as an image
+def get_mark_scheme_for(vector_store,year,question_number):
     results = vector_store.get(
         where={
             "$and": [
-                {"year": meta["year"]},
-                {"paper_code": meta["paper_code"]},
-                {"question_number": meta["question_number"]},
+                {"year": year},
+                {"paper_code": PAPER_CODE},
+                {"question_number": question_number},
                 {"doc_type": "mark_scheme"},
             ]
         }
     )
-    if not results["documents"]:
+    if not results["metadatas"]:
         return None
-    return results["documents"][0]
+    return results["metadatas"][0].get("image_path") or None
 
 #EVALUATION
 def generate_eval_set(vector_store, output_path="eval_set.json", limit=40):
@@ -430,7 +541,30 @@ def evaluate(retrieve_fn, eval_path="eval_set.json", k_values=(1, 3, 5, 10),labe
         "failures": failures,
     }
 
+#recall@k asks "did we find the ONE chunk this query was generated from"
+#but our queries are topical, so 8 questions can be correct and the metric
+#only counts 1. precision@k asks the fairer question: of what we returned,
+#how much is actually on topic. we reuse the agentic grader as the judge.
+def evaluate_precision(retrieve_fn, eval_path="eval_set.json", k=5, label=""):
+    from src.rag_project.agentic import grade_documents_batched
 
+    with open(eval_path) as f:
+        eval_items = json.load(f)
+
+    scores = []
+    for item in eval_items:
+        query = item["query"]
+        docs = retrieve_fn(query, k=k)
+        if not docs:
+            scores.append(0.0)
+            continue
+        _, score = grade_documents_batched(query, docs[:k])
+        scores.append(score)
+        time.sleep(1)          # grader is an API call, stay under the RPM cap
+
+    mean = sum(scores) / len(scores)
+    print(f"\n{label}: precision@{k} = {mean:.3f}  ({len(scores)} queries)")
+    return {"label": label, f"precision@{k}": mean}
 
 
 
@@ -589,7 +723,7 @@ def answer_with_mark_scheme(vector_store,hybrid_retriever,query,k=3):
     docs=full_retrieve(vector_store,hybrid_retriever,query,k=k)
 
     for source,doc in zip(result["sources"], docs):
-        ms_text=get_mark_scheme_for(vector_store,doc)
+        ms_text=get_mark_scheme_for(vector_store,doc.metadata["year"], doc.metadata["question_number"])
         source["mark_scheme"]=ms_text[:500] if ms_text else None
     
     return result
@@ -624,6 +758,18 @@ if __name__ == "__main__":
                 
         return [DummyDoc(source["chunk_id"]) for source in result["sources"]]
 
+    # precision judging needs the real text and not just chunk_ids
+    def agentic_docs_wrapper(query, k):
+        result = agentic_search(vector_store, hybrid, query, k=k)
+        ids = [s["chunk_id"] for s in result["sources"]]
+        if not ids:
+            return []
+        stored = vector_store.get(where={"chunk_id": {"$in": ids}})
+        return [Document(page_content=t, metadata=m)
+                for t, m in zip(stored["documents"], stored["metadatas"])]
+
+
+    
     # Run the evaluations
     print("\nRunning evaluations... (This may take a few minutes due to AI grading)")
     results = [
@@ -655,6 +801,21 @@ if __name__ == "__main__":
         r1 = r['recall'].get(1, r['recall'].get('1', 0.0))
         r5 = r['recall'].get(5, r['recall'].get('5', 0.0))
         print(f"{r['label']:<28} {r1:>8.3f} {r5:>8.3f} {r['mrr']:>8.3f}")
+
+        print("\n\nPRECISION (LLM judge)")
+    print("=" * 55)
+    precision_results = [
+        evaluate_precision(lambda q, k: vector_store.similarity_search(q, k=k),
+                           label="1. baseline (dense)"),
+        evaluate_precision(lambda q, k: full_retrieve(vector_store, hybrid, q, k, fetch_k=30),
+                           label="5. full stack"),
+        evaluate_precision(agentic_docs_wrapper,
+                           label="6. + agentic CRAG"),
+    ]
+    with open("precision_comparison.json", "w") as f:
+        json.dump(precision_results, f, indent=2)
+
+
     # ==========================================
     # NEW PHASE 6 ADDITION: Test Generation & Refusal
     # ==========================================
@@ -674,13 +835,20 @@ if __name__ == "__main__":
         print(f"USER QUERY: {q}")
         print("-" * 60)
         
-        # Notice we are using answer_with_mark_scheme here to test the full graph hop!
-        result = answer_with_mark_scheme(vector_store, hybrid, q)
+        result = agentic_search(vector_store, hybrid, q)
+        print(f"Refused: {result['refused']}")
+        print(f"Reason: {result['reason']}")
+        print(f"Sources used: {len(result['sources'])}")
         
         print("AI ANSWER:")
         print(result["answer"])
         print(f"\nSources used: {len(result['sources'])}")
         
         # Quick check to prove the mark scheme is attached to the payload
-        if result["sources"] and "mark_scheme" in result["sources"][0]:
+        if result["sources"] and "mark_scheme_image" in result["sources"][0]:
             print("Status: Mark scheme successfully attached to sources!")
+    
+
+
+
+
