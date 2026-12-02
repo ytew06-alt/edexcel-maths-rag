@@ -1,0 +1,122 @@
+[
+  {
+    "case": "Standard form (3m vs 4m multi-step)",
+    "anchor": "2018 Q18 (3m)",
+    "math_twin": "2019 Q21 (4m)",
+    "surface_trap": "2020 Q18 (4m)",
+    "embedding_sim_twin": 0.9239,
+    "embedding_sim_trap": 0.9544,
+    "embedding_fooled": true,
+    "rerank_score_twin": 1.342,
+    "rerank_score_trap": 1.386,
+    "rerank_fooled": true
+  },
+  {
+    "case": "Set notation vs Venn diagram",
+    "anchor": "2020 Q14 (4m)",
+    "math_twin": "2014 Q19 (3m)",
+    "surface_trap": "2023 Q15 (3m)",
+    "embedding_sim_twin": 0.882,
+    "embedding_sim_trap": 0.9187,
+    "embedding_fooled": true,
+    "rerank_score_twin": -8.097,
+    "rerank_score_trap": -1.988,
+    "rerank_fooled": true
+  },
+  {
+    "case": "Linear sequences vs pattern sticks",
+    "anchor": "2024 Q16 (3m)",
+    "math_twin": "2022 Q16 (3m)",
+    "surface_trap": "2021 Q17 (2m)",
+    "embedding_sim_twin": 0.9682,
+    "embedding_sim_trap": 0.9407,
+    "embedding_fooled": false,
+    "rerank_score_twin": 4.276,
+    "rerank_score_trap": 4.436,
+    "rerank_fooled": true
+  },
+  {
+    "case": "Ordering fractions vs mixed div",
+    "anchor": "2019 Q9 (7m)",
+    "math_twin": "2014 Q13 (4m)",
+    "surface_trap": "2016 Q11 (8m)",
+    "embedding_sim_twin": 0.9558,
+    "embedding_sim_trap": 0.8184,
+    "embedding_fooled": false,
+    "rerank_score_twin": -0.907,
+    "rerank_score_trap": -8.286,
+    "rerank_fooled": false
+  },
+  {
+    "case": "Calculator roots vs decimal display",
+    "anchor": "2020 Q10 (3m)",
+    "math_twin": "2017 Q18 (3m)",
+    "surface_trap": "2023 Q14 (3m)",
+    "embedding_sim_twin": 0.9373,
+    "embedding_sim_trap": 0.9346,
+    "embedding_fooled": false,
+    "rerank_score_twin": 2.56,
+    "rerank_score_trap": 2.515,
+    "rerank_fooled": false
+  },
+  {
+    "case": "Grid reflection vs rotation",
+    "anchor": "2021 Q12 (5m)",
+    "math_twin": "2020 Q13 (5m)",
+    "surface_trap": "2014 Q15 (4m)",
+    "embedding_sim_twin": 0.9555,
+    "embedding_sim_trap": 0.9213,
+    "embedding_fooled": false,
+    "rerank_score_twin": 1.783,
+    "rerank_score_trap": -4.24,
+    "rerank_fooled": false
+  },
+  {
+    "case": "Algebraic index laws vs expansion",
+    "anchor": "2018 Q16 (9m)",
+    "math_twin": "2016 Q16 (6m)",
+    "surface_trap": "2022 Q20 (5m)",
+    "embedding_sim_twin": 0.9235,
+    "embedding_sim_trap": 0.9139,
+    "embedding_fooled": false,
+    "rerank_score_twin": -2.804,
+    "rerank_score_trap": -3.19,
+    "rerank_fooled": false
+  },
+  {
+    "case": "Bearings scale vs angle geometry",
+    "anchor": "2014 Q18 (2m)",
+    "math_twin": "2018 Q14 (4m)",
+    "surface_trap": "2022 Q6 (5m)",
+    "embedding_sim_twin": 0.9146,
+    "embedding_sim_trap": 0.8269,
+    "embedding_fooled": false,
+    "rerank_score_twin": 1.026,
+    "rerank_score_trap": -1.083,
+    "rerank_fooled": false
+  },
+  {
+    "case": "Percentage change vs currency",
+    "anchor": "2014 Q20 (3m)",
+    "math_twin": "2022 Q21 (6m)",
+    "surface_trap": "2022 Q14 (5m)",
+    "embedding_sim_twin": 0.8584,
+    "embedding_sim_trap": 0.8692,
+    "embedding_fooled": true,
+    "rerank_score_twin": -7.711,
+    "rerank_score_trap": -10.047,
+    "rerank_fooled": false
+  },
+  {
+    "case": "Grid area vs inequality shading",
+    "anchor": "2014 Q5 (7m)",
+    "math_twin": "2015 Q5 (5m)",
+    "surface_trap": "2018 Q19 (5m)",
+    "embedding_sim_twin": 0.9363,
+    "embedding_sim_trap": 0.8211,
+    "embedding_fooled": false,
+    "rerank_score_twin": 4.396,
+    "rerank_score_trap": -4.222,
+    "rerank_fooled": false
+  }
+]

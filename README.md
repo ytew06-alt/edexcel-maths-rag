@@ -60,8 +60,8 @@ User Query
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/your-username/rag-project.git
-   cd rag-project
+   git clone https://github.com/ytew06-alt/edexcel-maths-rag.git
+   cd edexcel-maths-rag
    ```
 
 2. **Set up a virtual environment**:
@@ -112,6 +112,7 @@ Access the application at [http://localhost](http://localhost) (port 80).
 
 ```
 ├── chroma_db/               # Pre-indexed Chroma vector database (490+ question chunks)
+├── research_audit/          # Retrieval & generation audit scripts and JSON outputs
 ├── src/
 │   └── rag_project/
 │       ├── __init__.py

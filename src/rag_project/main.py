@@ -12,6 +12,8 @@ from typing import List, Dict, Any, Optional
 # global app state so vector store and retriever stay in memory
 state = {}
 
+#preloads chromadb, builds hybrid retriever, handles redis cache and json validation
+#serves the frontend and images
 
 @asynccontextmanager
 # load models before accepting traffic and clean up on shutdown

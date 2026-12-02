@@ -13,7 +13,7 @@ from .search import (
     RELEVANCE_THRESHOLD
 )
 
-MAX_RETRIES = 2 # total = 1 initial + 2 retries
+MAX_RETRIES = 2 #total = 1 initial + 2 retries
 PASS_THRESHOLD = 0.4
 
 GRADE_PROMPT = """Grade whether each retrieved exam question is relevant to the search.
@@ -23,7 +23,7 @@ SEARCH: {query}
 
 For each numbered question, answer YES or NO.
 Return ONLY a comma-separated list in order, e.g: YES,NO,YES,YES,NO"""
-
+#returns relevesny docuemnts and score
 def grade_documents_batched(query, docs):
     if not docs:
         return [], 0.0
@@ -35,6 +35,7 @@ def grade_documents_batched(query, docs):
     chain = get_llm() | StrOutputParser()
     try:
         raw = chain.invoke(GRADE_PROMPT.format(query=query, documents=doc_block))
+        #turns yes no yes to true false true
         verdicts = [v.strip().upper().startswith("Y") for v in raw.split(",")]
     except Exception as e:
         print(f"Batch Grading failed: {e}")
@@ -43,8 +44,10 @@ def grade_documents_batched(query, docs):
     if len(verdicts) != len(docs):
         print(f"Expected {len(docs)} verdicts, got {len(verdicts)} - keeping all")
         return docs, 1.0
+    #keep only the docd msrkeed as yes
 
     relevant = [doc for doc, ok in zip(docs, verdicts) if ok]
+    #fraction of the retrieved documents that were relevant
     score = len(relevant) / len(docs)
 
     # logs for docker
@@ -69,7 +72,7 @@ Guidelines:
 
 Return only the rewritten search, nothing else."""
 
-
+#if a query scores badly we rewrite it in an attempt to imporve search scores
 def rewrite_query(query):
     chain = get_llm() | StrOutputParser()
     try:

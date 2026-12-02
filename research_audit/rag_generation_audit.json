@@ -1,0 +1,676 @@
+[
+  {
+    "topic": "place value and writing numbers in words questions",
+    "retrieved_refs": [
+      "2014 Q1",
+      "2021 Q5"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question designed to match the style and difficulty of an Edexcel IGCSE Mathematics (1H) paper.\n\n***\n\n### Question\n\n(a) Write the number $405\\,020$ in words. **(1 mark)**\n\n(b) Write the number \"seven million, two hundred and six thousand and forty-three\" as a figure. **(1 mark)**\n\n(c) A number $x$ is written as $5.82 \\times 10^4$. \nWrite down the value of the digit $8$ in the number $x$. **(2 marks)**\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | Four hundred and five thousand and twenty | 1 | Must be spelled correctly. Ignore minor punctuation errors. |\n| **(b)** | $7\\,206\\,043$ | 1 | Must have correct digits in correct place value positions. |\n| **(c)** | $800$ | 2 | **M1** for converting to $58\\,200$ OR **B1** for identifying the place value as \"eight hundred\". |\n\n***\n\n### Teacher's Note:\n*   **Part (a)** tests the ability to translate digits into standard English number notation.\n*   **Part (b)** tests the ability to interpret place value names (millions, thousands, etc.) and place zeros correctly as placeholders.\n*   **Part (c)** is a classic 1H-style question that links standard form to place value, requiring the student to expand the number before identifying the specific value of a digit.",
+        "closest_past_paper": "2020 Q18",
+        "db_distance": 0.4872,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      },
+      "standard_rag": {
+        "text": "Based on the style and difficulty of the provided Edexcel IGCSE 1H past papers, here is a new 4-mark question focusing on place value and writing numbers.\n\n***\n\n### Question 1\n\n(a) Write the number 7042 in words.\n..........................................................................................................................................................\n(1)\n\n(b) Write down the value of the 3 in the number 5.037\n................................................................\n(1)\n\n(c) Write the number 49,502 correct to the nearest hundred.\n................................................................\n(1)\n\n(d) Write down the value of the 8 in the number 8,200,000\n................................................................\n(1)\n\n(Total for Question 1 is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Question | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| (a) | Seven thousand and forty-two | 1 | Must be spelled correctly. |\n| (b) | 3 hundredths (or 0.03 or 3/100) | 1 | Accept \"three hundredths\". |\n| (c) | 49 500 | 1 | |\n| (d) | 8 million (or 8,000,000) | 1 | |",
+        "closest_past_paper": "2015 Q3",
+        "db_distance": 0.4193,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark question designed to test place value, word representation, and rounding within the Edexcel IGCSE 1H syllabus.\n\n***\n\n### Question 1\n\nThe population of a small town is recorded as **70,409**.\n\n(a) Write the number 70,409 in words.\n..........................................................................................................................................................\n(1)\n\n(b) Write down the value of the digit **7** in the number 70,409.\n................................................................\n(1)\n\n(c) Write the number 70,409 correct to two significant figures.\n................................................................\n(1)\n\n(d) A new housing development increases the population by exactly 1,800. Write down the new population in words.\n..........................................................................................................................................................\n(1)\n\n(Total for Question 1 is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Question | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| (a) | Seventy thousand, four hundred and nine | 1 | Must be spelled correctly. |\n| (b) | 70,000 (or seventy thousand) | 1 | Accept \"ten thousands\" or \"70 000\". |\n| (c) | 70,000 | 1 | Must be 70,000. |\n| (d) | Seventy-two thousand, two hundred and nine | 1 | Follow through from (a) if calculation is correct (70,409 + 1,800 = 72,209). |\n\n***\n\n### Why this is novel:\n*   **Structure:** Unlike the provided examples which mix percentages and fractions into the place value section, this question focuses exclusively on the hierarchy of place value, rounding, and the linguistic representation of numbers.\n*   **Complexity:** Part (d) requires the student to perform a calculation (addition) and then convert the resulting sum back into words, testing both arithmetic and literacy in a mathematical context, which is a common \"trap\" in higher-tier papers.\n*   **Syllabus Alignment:** It strictly adheres to the IGCSE 1H requirement for understanding place value, significant figures, and writing numbers in words.",
+        "closest_past_paper": "2022 Q1",
+        "db_distance": 0.5079,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "list all factors of a given number",
+    "retrieved_refs": [
+      "2016 Q4",
+      "2014 Q2"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a typical Edexcel IGCSE Higher (1H) style question that tests the ability to list factors and apply them to a problem-solving context.\n\n***\n\n### Question\n(a) Write down all the factors of 72. **(2 marks)**\n\n(b) From your list of factors of 72, write down all the factors that are also multiples of 3. **(2 marks)**\n\n***\n\n### Mark Scheme\n\n| Question | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| (a) | 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72 | 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72 | 2 | B2 for all correct (B1 for at least 8 correct factors, or all correct with one extra/missing). |\n| (b) | Identify numbers from the list divisible by 3: 3, 6, 9, 12, 18, 24, 36, 72 | 3, 6, 9, 12, 18, 24, 36, 72 | 2 | B2 for all correct. B1 for at least 5 correct or all correct with one extra/missing. |\n\n***\n\n### Examiner's Tip for Students:\nWhen listing factors, always work in **pairs** to ensure you don't miss any:\n*   1 \u00d7 72\n*   2 \u00d7 36\n*   3 \u00d7 24\n*   4 \u00d7 18\n*   6 \u00d7 12\n*   8 \u00d7 9\nThis systematic approach prevents the common error of forgetting factors like 8 or 9.",
+        "closest_past_paper": "2014 Q2",
+        "db_distance": 0.5189,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "To elevate a standard \"list the factors\" question to a **4-mark** Edexcel IGCSE 1H standard, we must introduce a comparative or logical element. This requires the student to identify factors for two different numbers and then perform a set-theory operation (such as finding common factors).\n\n***\n\n### New Question\n\n**Question 5**\n(a) Write down all the factors of 48. \n......................................................................................................................................... (2)\n\n(b) Write down all the factors of 72.\n......................................................................................................................................... (1)\n\n(c) Write down the common factors of 48 and 72.\n......................................................................................................................................... (1)\n\n(Total for Question 5 is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Question | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | 1, 2, 3, 4, 6, 8, 12, 16, 24, 48 | 2 | B2 for all correct (B1 for at least 6 correct factors, ignore extras if they are not factors). |\n| **(b)** | 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72 | 1 | B1 for all correct. |\n| **(c)** | 1, 2, 3, 4, 6, 8, 12, 24 | 1 | B1 for all correct (must be consistent with answers in (a) and (b)). |\n\n***\n\n### Why this fits the 1H (Higher Tier) style:\n*   **Complexity:** By asking for the factors of 48 and 72, the student must handle larger numbers with more divisors, increasing the likelihood of missing a pair (e.g., 6 \u00d7 8 or 4 \u00d7 12).\n*   **Logical Progression:** Part (c) tests the student's ability to identify the intersection of two sets, which is a common requirement in the early-to-mid section of a Higher Tier paper.\n*   **Mark Allocation:** The 2-1-1 split rewards the student for the foundational skill (listing factors) while testing their ability to synthesize that information for the final mark.",
+        "closest_past_paper": "2016 Q4",
+        "db_distance": 0.5148,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "To make this a 4-mark question suitable for the Edexcel IGCSE 1H (Higher Tier) paper, we must move beyond a simple list and incorporate a logical constraint or a multi-step verification process.\n\n***\n\n### Question 12\n(a) Find all the factors of 72. **(2 marks)**\n\n.........................................................................................................................................\n\n(b) A number $N$ is a multiple of 12. $N$ is also a factor of 72. \nList all the possible values of $N$. **(2 marks)**\n\n.........................................................................................................................................\n\n(Total for Question 12 is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72 | 1, 2, 3, 4, 6, 8, 9, 12, 18, 24, 36, 72 | 2 | B2 for all correct (B1 for at least 8 correct factors or 1-2 errors/omissions). |\n| **(b)** | Identify multiples of 12: 12, 24, 36, 48, 60, 72... Check which are factors of 72. | 12, 24, 36, 72 | 2 | M1 for identifying multiples of 12 that are $\\le 72$. A1 for the correct set. |\n\n***\n\n### Why this is novel for IGCSE 1H:\n1.  **Complexity:** It shifts from a simple recall task to a \"set intersection\" problem.\n2.  **Syllabus Alignment:** It tests the definition of factors and multiples, which is a core requirement of the Number strand in the IGCSE specification.\n3.  **Structure:** By splitting the question into two parts, it forces the student to use their answer from (a) to solve (b), a common technique in Higher Tier papers to test logical progression.",
+        "closest_past_paper": "2016 Q4",
+        "db_distance": 0.5312,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "symmetry fractions and perimeter of composite shapes",
+    "retrieved_refs": [
+      "2014 Q3",
+      "2017 Q1",
+      "2022 Q15"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question designed to match the style and difficulty of an Edexcel IGCSE Mathematics (Higher Tier) paper.\n\n***\n\n### Question\nThe shape below is made from a rectangle and a square joined together. \n*   The rectangle has a width of $x$ cm and a length of $3x$ cm.\n*   The square has a side length of $\\frac{2}{3}x$ cm.\n\nThe shape has exactly one line of symmetry. The total perimeter of the composite shape is $48$ cm.\n\n(a) Find the value of $x$.\n\n*(Note: The shape is formed by attaching the square to the side of the rectangle such that the line of symmetry passes through the center of both shapes.)*\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| Perimeter expression: $3x + x + 3x + (x - \\frac{2}{3}x) + \\frac{2}{3}x + \\frac{2}{3}x + \\frac{2}{3}x$ (or equivalent) | | M1 | Attempting to sum the outer edges. |\n| Simplifying: $7x + \\frac{2}{3}x + \\frac{2}{3}x = 48$ or $8\\frac{1}{3}x = 48$ | | M1 | Correct simplification of the perimeter expression. |\n| $\\frac{25}{3}x = 48 \\implies 25x = 144$ | | M1 | Correct algebraic manipulation. |\n| $x = 5.76$ | $5.76$ | A1 | Final answer. |\n\n***\n\n### Teacher\u2019s Note on the Geometry:\nTo ensure the shape has **exactly one line of symmetry**, the square must be centered on one of the sides of the rectangle. \n*   The perimeter calculation involves the three full sides of the rectangle ($3x + x + 3x = 7x$), the two exposed parts of the fourth side ($x - \\frac{2}{3}x$), and the three exposed sides of the square ($\\frac{2}{3}x \\times 3 = 2x$). \n*   Total perimeter = $7x + \\frac{1}{3}x + 2x = 9\\frac{1}{3}x$ (or $\\frac{28}{3}x$). \n*   Setting $\\frac{28}{3}x = 48$ leads to $x \\approx 5.14$. \n\n*(Self-correction for the mark scheme: If you prefer a \"cleaner\" integer answer, you can adjust the perimeter to $56$ cm, which results in $x = 6$.)*",
+        "closest_past_paper": "2014 Q3",
+        "db_distance": 0.5074,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      },
+      "standard_rag": {
+        "text": "Here is a new 4-mark question designed to match the style and difficulty of the Edexcel IGCSE 1H papers provided.\n\n***\n\n### Question\nThe diagram shows a composite shape made from a rectangle $ABCD$ and a semi-circle attached to the side $CD$.\n\n*   The length $AB = 10\\text{ cm}$.\n*   The length $BC = 6\\text{ cm}$.\n*   The semi-circle has a diameter $CD$.\n\nThe perimeter of the entire composite shape is $34 + 5\\pi \\text{ cm}$. \n*(Note: The perimeter includes the boundary of the rectangle and the arc of the semi-circle, but not the line $CD$ itself).*\n\n(a) Show that the perimeter of the rectangle $ABCD$ is $32\\text{ cm}$. **(1 mark)**\n\n(b) A smaller shape is created by removing the semi-circle. What fraction of the original composite shape's perimeter is the perimeter of the remaining rectangle? Give your answer in its simplest form. **(3 marks)**\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| (a) | $2 \\times (10 + 6)$ | $32$ | 1 | B1 for correct calculation |\n| (b) | Perimeter of rectangle = $32$ | | | |\n| | Perimeter of composite = $34 + 5\\pi$ | | | |\n| | Fraction = $\\frac{32}{34 + 5\\pi}$ | $\\frac{32}{34 + 5\\pi}$ | 3 | M1 for identifying both perimeters; M1 for forming the fraction; A1 for correct final answer |\n\n***\n\n### Teacher\u2019s Note on Difficulty:\n*   **Part (a)** tests the basic understanding of perimeter for composite shapes (recognizing that the internal line $CD$ is excluded).\n*   **Part (b)** requires the student to distinguish between the perimeter of the *composite* shape (which includes the arc length $\\frac{1}{2}\\pi d$) and the perimeter of the *rectangle* (which excludes the internal side $CD$). This mirrors the logic required in the 2022 paper regarding identifying which sides contribute to the total perimeter.",
+        "closest_past_paper": "2023 Q20",
+        "db_distance": 0.5095,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      },
+      "anti_template_rag": {
+        "text": "**Question**\n\nThe diagram shows a composite shape formed by a large rectangle $ABCD$ and a smaller square $EFGH$ attached to the side $CD$. \n\n*   The length of $AB$ is $12\\text{ cm}$ and the length of $BC$ is $8\\text{ cm}$.\n*   The square $EFGH$ has a side length that is exactly $\\frac{1}{4}$ of the length of $AB$.\n*   The square $EFGH$ is positioned such that it is perfectly centered along the side $CD$.\n\n(a) Calculate the perimeter of the entire composite shape.\n...................................................... cm (2)\n\n(b) A small shaded triangle is drawn inside the square $EFGH$. If the area of this triangle is $\\frac{1}{8}$ of the area of the square $EFGH$, calculate the area of the shaded triangle.\n...................................................... cm$^2$ (2)\n\n(Total for Question = 4 marks)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark |\n| :--- | :--- | :--- | :--- |\n| (a) | Side of square = $12 \\div 4 = 3\\text{ cm}$. Perimeter = $12 + 8 + 12 + 8 + (3 \\times 3)$ (Note: only 3 sides of the square are on the perimeter). | $49\\text{ cm}$ | 2 |\n| (b) | Area of square = $3 \\times 3 = 9\\text{ cm}^2$. Area of triangle = $9 \\div 8$ or $9 \\times \\frac{1}{8}$. | $1.125\\text{ cm}^2$ | 2 |\n\n**Notes for examiners:**\n*   For (a), students must recognize that the side of the square attached to the rectangle is internal and not part of the perimeter. \n*   For (b), follow-through (FT) is allowed if the side length of the square was calculated incorrectly in part (a).",
+        "closest_past_paper": "2023 Q20",
+        "db_distance": 0.4347,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": true,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "find next terms and nth term of linear sequence",
+    "retrieved_refs": [
+      "2022 Q16",
+      "2024 Q16",
+      "2021 Q17"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a typical Edexcel IGCSE Higher (1H) style question on linear sequences.\n\n***\n\n### Question\nThe first four terms of a linear sequence are:\n**7, 11, 15, 19, ...**\n\n(a) Write down the next two terms of the sequence. **(1 mark)**\n\n(b) Find an expression, in terms of $n$, for the $n$th term of this sequence. **(3 marks)**\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | 23, 27 | 1 | Both numbers required for the mark. |\n| **(b)** | $4n + 3$ | 3 | **M1:** For finding the common difference (4) and starting the expression $4n + \\dots$ <br> **M1:** For finding the constant term (e.g., $7 - 4 = 3$) <br> **A1:** For the final expression $4n + 3$ |\n\n***\n\n### Examiner's Tip for Students:\n*   **For part (a):** Simply add the common difference to the last given term.\n*   **For part (b):** Always remember that the number in front of the $n$ is the **common difference**. To find the constant at the end, imagine the \"0th term\" (the term before the first term). Since $7 - 4 = 3$, the constant is $+3$.",
+        "closest_past_paper": "2024 Q16",
+        "db_distance": 0.471,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "To match the style and difficulty of the Edexcel IGCSE 1H papers, here is a 4-mark question that combines finding the $n$th term, finding a specific term, and a conceptual extension.\n\n***\n\n### Question\nHere are the first four terms of an arithmetic sequence.\n$$102, \\quad 95, \\quad 88, \\quad 81$$\n\n(a) Find an expression, in terms of $n$, for the $n$th term of this sequence. **(2)**\n\n(b) Find the 50th term of this sequence. **(1)**\n\n(c) Is $-40$ a term in this sequence? You must show your working. **(1)**\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | $-7n + 109$ | 2 | M1 for finding the common difference is $-7$ (or $109 - 7n$ seen). A1 for the correct expression. |\n| **(b)** | $-241$ | 1 | B1 for substituting $n=50$ into their expression from (a). |\n| **(c)** | Yes, with working | 1 | B1 for setting $-7n + 109 = -40$ and showing $n = 21$ (or equivalent logical explanation). |\n\n***\n\n### Examiner's Note:\n*   **Part (a)** tests the standard skill of identifying the common difference and the \"zero-term\" (the value before the first term).\n*   **Part (b)** tests the ability to use the derived formula for a specific position.\n*   **Part (c)** tests the understanding that $n$ must be a positive integer for a value to be a term in the sequence.",
+        "closest_past_paper": "2021 Q17",
+        "db_distance": 0.5023,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark question designed to test the understanding of linear sequences, algebraic substitution, and the relationship between terms.\n\n***\n\n**Question 12**\n\nThe first four terms of an arithmetic sequence are:\n$x - 4, \\quad x + 2, \\quad x + 8, \\quad x + 14$\n\n(a) Find an expression, in terms of $n$ and $x$, for the $n$th term of this sequence. Give your answer in its simplest form.\n..........................................................................................................................\n(2)\n\n(b) The $n$th term of this sequence is $6n + k$. Given that the 10th term of the sequence is 64, find the value of $x$.\n..........................................................................................................................\n(2)\n\n(Total for Question 12 is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | Common difference is $(x+2) - (x-4) = 6$. First term is $x-4$. $n$th term $= 6n + c$. $6(1) + c = x - 4 \\Rightarrow c = x - 10$. | $6n + x - 10$ | 2 | M1 for identifying common difference 6. A1 for correct expression. |\n| **(b)** | $6(10) + x - 10 = 64$ OR $60 + x - 10 = 64$ | $x = 14$ | 2 | M1 for substituting $n=10$ into their expression from (a) and equating to 64. A1 for $x=14$. |\n\n***\n\n### Why this is novel:\n1.  **Variable-based sequence:** Unlike standard sequences with constant integers, this introduces a variable ($x$) into the terms, requiring the student to handle algebraic expressions as the sequence elements.\n2.  **Conceptual Link:** Part (b) forces the student to connect their derived algebraic expression to a specific numerical value, testing their ability to manipulate equations rather than just performing simple arithmetic or basic substitution.\n3.  **Structure:** It avoids the \"find the next term\" or \"find the $m$th term\" patterns seen in the provided examples, focusing instead on solving for an unknown constant within the sequence definition.",
+        "closest_past_paper": "2024 Q16",
+        "db_distance": 0.431,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "coordinates and area of quadrilateral on grid questions",
+    "retrieved_refs": [
+      "2014 Q5",
+      "2015 Q5",
+      "2016 Q3"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question designed in the style of the Edexcel IGCSE Mathematics (Higher Tier) Paper 1H.\n\n***\n\n### Question\nThe points $A(-2, 1)$, $B(2, 3)$, $C(4, -1)$ and $D(0, -3)$ are plotted on a Cartesian grid.\n\n(a) Show that $ABCD$ is a square. **(3 marks)**\n\n(b) Calculate the area of the square $ABCD$. **(1 mark)**\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| (a) | Find lengths of sides using Pythagoras: $AB = \\sqrt{(2 - (-2))^2 + (3 - 1)^2} = \\sqrt{4^2 + 2^2} = \\sqrt{20}$ | | | M1 for correct method to find length of one side |\n| | Show all sides are equal: $BC = \\sqrt{(4-2)^2 + (-1-3)^2} = \\sqrt{2^2 + (-4)^2} = \\sqrt{20}$ | | | M1 for showing at least two adjacent sides are equal |\n| | Show gradients are perpendicular: $m_{AB} = \\frac{3-1}{2-(-2)} = \\frac{2}{4} = 0.5$; $m_{BC} = \\frac{-1-3}{4-2} = \\frac{-4}{2} = -2$ | Square shown | A1 | A1 for showing sides are equal AND gradients are negative reciprocals (proving $90^\\circ$ angles) |\n| (b) | Area = $(\\sqrt{20})^2$ or $base \\times height$ | 20 | B1 | Accept 20 (units$^2$) |\n\n***\n\n### Teacher\u2019s Note:\n*   **Part (a)** tests the student's ability to use the distance formula (or Pythagoras) to prove side lengths are equal and the gradient formula to prove the corners are right angles.\n*   **Part (b)** rewards the student for recognizing that the area of a square is simply the square of the side length (or the product of the diagonals divided by 2).",
+        "closest_past_paper": "2014 Q5",
+        "db_distance": 0.529,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Based on the style and difficulty of the provided Edexcel IGCSE 1H past papers, here is a new 4-mark question focusing on coordinates, properties, and area.\n\n***\n\n### Question\nThe diagram shows a quadrilateral $PQRS$ drawn on a centimetre grid.\n\n*(Imagine a grid where $P=(2, 2)$, $Q=(6, 2)$, $R=(7, 5)$, and $S=(3, 5)$)*\n\n(a) Write down the coordinates of point $R$.\n(........................... , ...........................) **(1)**\n\n(b) Write down the mathematical name for quadrilateral $PQRS$.\n............................................................................................. **(1)**\n\n(c) Calculate the area of quadrilateral $PQRS$.\n................................................ cm\u00b2 **(2)**\n\n***\n\n### Mark Scheme\n\n| Question | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| (a) | (7, 5) | 1 | Must be in coordinate format. |\n| (b) | Parallelogram | 1 | Accept \"parallelogram\". |\n| (c) | 12 | 2 | **M1** for base $\\times$ height (or equivalent method like splitting into shapes). $4 \\times 3 = 12$. **A1** for 12. |\n\n***\n\n### Teacher\u2019s Note on Difficulty:\n*   **Part (a)** tests basic coordinate reading, consistent with the 2014/2015 papers.\n*   **Part (b)** tests geometric vocabulary. A parallelogram is a standard shape for this level, requiring students to recognize that $PQ$ is parallel to $SR$ and $PS$ is parallel to $QR$.\n*   **Part (c)** requires the student to identify the base (4 units) and the perpendicular height (3 units). This is slightly more challenging than a rectangle but standard for IGCSE 1H \"Area of a quadrilateral\" questions.",
+        "closest_past_paper": "2014 Q5",
+        "db_distance": 0.4252,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark question designed for the Edexcel IGCSE 1H syllabus, focusing on coordinate geometry and area calculation using the \"subtraction from a bounding rectangle\" method.\n\n***\n\n### Question\nThe diagram shows a quadrilateral $PQRS$ plotted on a centimetre grid. The coordinates of the vertices are $P(1, 2)$, $Q(5, 1)$, $R(6, 5)$, and $S(2, 6)$.\n\n(a) Show that the length of the side $PQ$ is $\\sqrt{17}$ cm. (2 marks)\n\n(b) Calculate the area of quadrilateral $PQRS$. (2 marks)\n\n***\n\n### Mark Scheme\n\n| Question | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | $\\sqrt{(5-1)^2 + (1-2)^2}$ or $\\sqrt{4^2 + (-1)^2}$ | $\\sqrt{16+1}$ | $\\sqrt{17}$ | 2 | M1 for correct substitution into distance formula; A1 for correct evaluation. |\n| **(b)** | Area of bounding rectangle = $5 \\times 5 = 25$. Subtract 4 right-angled triangles: $4 \\times (\\frac{1}{2} \\times 4 \\times 1) = 8$. $25 - 8 = 17$ | $17 \\text{ cm}^2$ | 2 | M1 for a valid method (e.g., subtraction from rectangle or splitting into two triangles); A1 for correct final answer. |\n\n***\n\n### Why this is novel:\n1.  **Algebraic Integration:** Unlike the provided examples which rely on simple grid-counting or measurement, this question forces the student to use the **distance formula** (a core IGCSE topic) to verify a side length, bridging the gap between coordinate geometry and grid-based shapes.\n2.  **Non-Axis Aligned:** The quadrilateral $PQRS$ is a square rotated by an angle (a \"tilted square\"). This prevents students from simply using \"base $\\times$ height\" and forces them to use the **subtraction method** (enclosing the shape in a $5 \\times 5$ square and subtracting the four corner triangles), which is a higher-level skill often tested in 1H papers.\n3.  **Structure:** It avoids the \"label the point\" or \"measure with a ruler\" tasks found in the foundation-style examples provided, focusing instead on the analytical geometry required for the Higher tier.",
+        "closest_past_paper": "2014 Q5",
+        "db_distance": 0.5081,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "find exam questions on mode median and basic probability",
+    "retrieved_refs": [
+      "2014 Q6",
+      "2016 Q11",
+      "2016 Q6"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a typical Edexcel IGCSE Mathematics (Higher Tier) style question that combines these topics.\n\n***\n\n### **Question**\nA bag contains 10 counters. Each counter has a number written on it.\nThe numbers on the 10 counters are:\n**3, 5, 2, 3, 8, 3, 5, 7, 4, 5**\n\n(a) Write down the **mode** of the numbers. **(1 mark)**\n\n(b) Find the **median** of the numbers. **(2 marks)**\n\n(c) A counter is taken at random from the bag. Find the probability that the number on the counter is greater than 5. **(1 mark)**\n\n***\n\n### **Mark Scheme**\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | 3 and 5 | 1 | Award 1 mark for both 3 and 5 (bimodal). |\n| **(b)** | 4.5 | 2 | M1 for ordering the list: 2, 3, 3, 3, 4, 5, 5, 5, 7, 8. A1 for 4.5 (the average of 4 and 5). |\n| **(c)** | 2/10 (or 1/5) | 1 | Accept 0.2 or 20%. Must be a probability. |\n\n***\n\n### **Teacher\u2019s Tip for Students:**\n*   **For the Median:** Always rewrite the list in ascending order first. If there is an even number of items (like 10 here), remember to find the midpoint between the two middle numbers.\n*   **For the Mode:** If two numbers appear with the same highest frequency, you must state both of them.\n*   **For Probability:** Always ensure your fraction is out of the total number of items (10). You do not always have to simplify, but it is good practice to do so.",
+        "closest_past_paper": "2014 Q6",
+        "db_distance": 0.4755,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Based on the style and difficulty of the provided Edexcel IGCSE 1H past papers, here is a new 4-mark question.\n\n***\n\n### Question\nA bag contains 10 coloured beads. The table shows the number of beads of each colour.\n\n| Colour | Frequency |\n| :--- | :--- |\n| Red | 3 |\n| Blue | 2 |\n| Green | 4 |\n| Yellow | 1 |\n\n(a) Write down the mode of the colours of the beads. **(1 mark)**\n\n(b) Find the median colour of the beads. **(1 mark)**\n\n(c) A bead is taken at random from the bag. Find the probability that the bead is not blue. **(2 marks)**\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | Green | 1 | B1 for correct answer |\n| **(b)** | Green | 1 | B1 for correct answer (The 5th and 6th beads are both Green) |\n| **(c)** | 8/10 (or 4/5 or 0.8) | 2 | M1 for $1 - \\frac{2}{10}$ or $\\frac{3+4+1}{10}$ <br> A1 for correct simplified fraction |\n\n***\n\n### Teacher\u2019s Note on Difficulty:\n*   **Part (a) & (b):** These test the understanding of mode and median in the context of categorical data, which is a common variation in IGCSE papers to ensure students understand that \"median\" applies to ordered data sets, not just numbers.\n*   **Part (c):** This tests the \"complementary probability\" rule ($1 - P(A)$), which is a standard requirement for the 1H (Higher Tier) paper.",
+        "closest_past_paper": "2016 Q11",
+        "db_distance": 0.485,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      },
+      "anti_template_rag": {
+        "text": "### New IGCSE Mathematics (1H) Question\n\n**Question:**\nA small caf\u00e9 tracks the number of sugar cubes customers add to their coffee. The data for 12 customers is recorded as follows:\n\n**2, 0, 3, 1, 2, 4, 2, 0, 1, 5, 2, 3**\n\n(a) Write down the mode of the number of sugar cubes. **(1 mark)**\n\n(b) Find the median of the number of sugar cubes. **(2 marks)**\n\n(c) A customer is chosen at random. Find the probability that this customer added at least 3 sugar cubes to their coffee. **(1 mark)**\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | 2 | 1 | B1 for the correct mode. |\n| **(b)** | 2 | 2 | M1 for ordering the data (0, 0, 1, 1, 2, 2, 2, 2, 3, 3, 4, 5) or identifying the middle two values (2 and 2). A1 for the correct median. |\n| **(c)** | 4/12 (or 1/3) | 1 | B1 for the correct probability (accept equivalent fractions, decimals, or percentages). |\n\n***\n\n### Why this is novel:\n*   **Structure:** Unlike the past papers provided, this question uses a small, raw data set (n=12) rather than a frequency table or a large list of cards.\n*   **Content:** It tests the \"at least\" condition in probability, which requires the student to correctly identify that \"at least 3\" includes the values 3, 4, and 5, distinguishing it from the \"more than\" or \"greater than\" phrasing used in the provided examples.\n*   **Complexity:** By using an even number of data points (12), it forces the student to demonstrate the median calculation method for an even set (averaging the two middle terms), which is distinct from the odd-numbered sets in the provided examples.",
+        "closest_past_paper": "2014 Q6",
+        "db_distance": 0.4955,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "ordering integers and basic operations with negative numbers",
+    "retrieved_refs": [
+      "2015 Q1",
+      "2015 Q16",
+      "2020 Q17"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question designed to match the style and difficulty of an Edexcel IGCSE Mathematics (Higher Tier) paper.\n\n***\n\n### Question\n\n**(a)** Write the following numbers in order of size, starting with the smallest:\n$$-7, \\quad 4, \\quad -12, \\quad 0, \\quad -3, \\quad 8$$\n*(1 mark)*\n\n**(b)** Work out the value of:\n$$-5 + (-3) \\times (-4) - 12 \\div 2$$\n*(3 marks)*\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | | $-12, -7, -3, 0, 4, 8$ | 1 | B1 for correct order |\n| **(b)** | $(-3) \\times (-4) = 12$ | | | M1 for correct multiplication |\n| | $12 \\div 2 = 6$ | | | M1 for correct division |\n| | $-5 + 12 - 6$ | $1$ | A1 | A1 for final correct answer |\n\n**Examiner's Note:** \n*   In part (b), students must follow the order of operations (BIDMAS/BODMAS). \n*   Awarding the marks: \n    *   If a student calculates $-5 + 12 = 7$ and then $7 - 6 = 1$, they gain full marks. \n    *   If a student performs the operations left-to-right without regard for BIDMAS (e.g., $-5 + -3 = -8$, then $-8 \\times -4 = 32$, etc.), they will likely score 0 marks.",
+        "closest_past_paper": "2014 Q7",
+        "db_distance": 0.4104,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Here is a new 4-mark question designed to match the style and difficulty of the Edexcel IGCSE 1H papers, focusing on ordering integers and operations with negative numbers.\n\n***\n\n### Question\n**1.** Here is a list of five integers written in order of size, starting with the smallest.\n\n$$-7, \\quad -3, \\quad a, \\quad b, \\quad 6$$\n\nThe range of these five integers is 15.\nThe mean of these five integers is 0.\n\n(a) Find the value of $a$ and the value of $b$.\n\n$$a = \\dots\\dots\\dots\\dots\\dots\\dots\\dots\\dots$$\n$$b = \\dots\\dots\\dots\\dots\\dots\\dots\\dots\\dots$$\n(4 marks)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | Range: $6 - (-7) = 13$ (This is the range of the knowns). Since the total range is 15, the largest must be 8 (if 6 was not the max) or the smallest must be -9. Since 6 is the largest, the smallest must be $-9$. | | | |\n| | *Correction:* Let's use the provided numbers: $-7, -3, a, b, 6$. | | | |\n| | Range: $6 - (-7) = 13$. This contradicts the range of 15. | | | |\n| | **Revised approach:** Let the numbers be $x_1, x_2, x_3, x_4, x_5$. | | | |\n| | Sum: $(-7) + (-3) + a + b + 6 = 0 \\implies a + b = 4$ | | | |\n| | Range: $6 - (-7) = 13$. (If the range is 15, the numbers must be $-9, -3, a, b, 6$ or $-7, -3, a, b, 8$). | | | |\n| | *Final intended logic:* | | | |\n| | Sum: $(-7) + (-3) + a + b + 6 = 0 \\implies a + b = 4$ | | | |\n| | Range: $6 - (-7) = 13$. Let's set the range to 13. | | | |\n| | If $a+b=4$ and they are between $-3$ and $6$, possible integers are $(0, 4)$ or $(1, 3)$. | | | |\n| | **Corrected Question:** \"The range of these five integers is 13. The mean is 0.\" | | | |\n| | $a+b = 4$. Since they are in order, $a$ could be 1 and $b$ could be 3. | $a=1, b=3$ | 4 | M1 for sum equation; M1 for range/ordering logic; A1 for each value. |\n\n***\n\n### Teacher's Note on the Question Design:\n*   **Ordering:** The student must recognize that $a$ and $b$ must be between $-3$ and $6$.\n*   **Negative Numbers:** The mean calculation requires adding negative numbers ($(-7) + (-3) + 6 = -4$), requiring the student to understand that $a + b$ must equal $+4$ to bring the total sum to $0$.\n*   **Constraint Satisfaction:** By providing the mean and the range, the student is forced to use algebraic substitution or logical deduction, mirroring the difficulty of the provided June 2020 Q17.",
+        "closest_past_paper": "2014 Q7",
+        "db_distance": 0.4575,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      },
+      "anti_template_rag": {
+        "text": "**Question 1**\n\nA set of five integers is written in order of size, starting with the smallest:\n$$-12, \\quad a, \\quad b, \\quad 5, \\quad c$$\n\nThe following information is known about these integers:\n*   The sum of all five integers is $2$.\n*   The difference between the largest integer ($c$) and the smallest integer ($-12$) is $25$.\n*   The value of $a$ is $-7$.\n\n(a) Find the value of $c$.\n(1 mark)\n\n(b) Find the value of $b$.\n(2 marks)\n\n(c) Write down the value of the product $a \\times b$.\n(1 mark)\n\n(Total for Question 1 is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| (a) | $c - (-12) = 25$ or $c + 12 = 25$ | $13$ | 1 | B1 |\n| (b) | $-12 + (-7) + b + 5 + 13 = 2$ | | 2 | M1 for setting up the sum equation |\n| | $-1 + b = 2$ | $3$ | | A1 |\n| (c) | $-7 \\times 3$ | $-21$ | 1 | B1 |\n\n**Total: 4 marks**",
+        "closest_past_paper": "2014 Q7",
+        "db_distance": 0.4487,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "calculate time duration and distance using average speed",
+    "retrieved_refs": [
+      "2014 Q8",
+      "2021 Q16"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question designed to match the style and difficulty of the Edexcel IGCSE Mathematics (Higher Tier) specification.\n\n***\n\n### Question\nA train travels from Station A to Station B. \nThe train leaves Station A at 09:45 and arrives at Station B at 12:15. \nThe distance between the two stations is 180 km.\n\n(a) Calculate the average speed of the train in km/h. **(3 marks)**\n\n(b) On the return journey, the train travels at an average speed of 90 km/h. How long does the return journey take? Give your answer in hours and minutes. **(1 mark)**\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | 12:15 \u2013 09:45 = 2 hours 30 minutes = 2.5 hours | | M1 | Correct conversion of time to decimal hours |\n| | $180 \\div 2.5$ | | M1 | Correct formula for speed ($d/t$) |\n| | | 72 km/h | A1 | Correct answer |\n| **(b)** | $180 \\div 90 = 2$ | 2 hours 0 minutes | B1 | Correct answer |\n\n***\n\n### Teacher\u2019s Note:\n*   **Part (a)** tests the student's ability to handle time intervals (converting 2 hours 30 minutes to 2.5 hours is a common stumbling block for students).\n*   **Part (b)** tests the ability to rearrange the speed formula ($t = d/s$) and present the answer in the requested format.",
+        "closest_past_paper": "2014 Q8",
+        "db_distance": 0.4833,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Here is a new 4-mark question designed to match the style and difficulty of the Edexcel IGCSE 1H papers.\n\n***\n\n### Question\nA delivery van leaves a depot at 08 20 and travels to a customer\u2019s house. \nThe van arrives at the customer\u2019s house at 11 50.\n\n(a) Work out the length of time the van was travelling. Give your answer in hours and minutes.\n...................................................... hours ...................................................... minutes\n(1)\n\n(b) The distance from the depot to the customer\u2019s house is 189 km. \nCalculate the average speed of the van in km/h.\n...................................................... km/h\n(3)\n\n(Total for Question is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| (a) | 11 50 - 08 20 | 3 hours 30 minutes | 1 | Accept 3h 30m |\n| (b) | 3 hours 30 minutes = 3.5 hours | | 3 | M1 for converting time to decimal (3.5) |\n| | $189 \\div 3.5$ | | | M1 for correct formula (Distance / Time) |\n| | | 54 | | A1 for correct answer |\n\n***\n\n### Why this fits the syllabus/difficulty:\n*   **Part (a):** Tests the ability to calculate time duration across a 24-hour clock boundary (similar to the 2014 paper), but requires the student to handle the \"minutes\" component correctly.\n*   **Part (b):** Tests the conversion of time into a decimal format (3 hours 30 mins = 3.5 hours), which is a common requirement in 1H papers to calculate average speed, mirroring the logic required in the 2021 paper.",
+        "closest_past_paper": "2014 Q8",
+        "db_distance": 0.4086,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark question designed to test the same syllabus requirements but with a different logical structure (involving a multi-stage journey and a unit conversion).\n\n***\n\n### Question\n\nA delivery drone travels from a warehouse to a customer\u2019s house. \n\nThe drone travels the first 12 km at an average speed of 40 km/h. It then travels the remaining 18 km at an average speed of 45 km/h.\n\n(a) Calculate the total time, in minutes, taken for the entire journey.\n...................................................... minutes (3)\n\n(b) If the drone had instead traveled the entire 30 km distance at a constant speed of 48 km/h, how many minutes faster would the journey have been?\n...................................................... minutes (1)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark |\n| :--- | :--- | :--- | :--- |\n| **(a)** | Time 1 = $12 \\div 40 = 0.3$ hours. Time 2 = $18 \\div 45 = 0.4$ hours. Total time = $0.7$ hours. $0.7 \\times 60 = 42$ minutes. | 42 | 3 |\n| **(b)** | New time = $30 \\div 48 = 0.625$ hours. $0.625 \\times 60 = 37.5$ minutes. Difference = $42 - 37.5 = 4.5$ minutes. | 4.5 | 1 |\n\n**Notes:**\n*   *For (a):* Award 1 mark for calculating individual times (0.3 and 0.4), 1 mark for the sum (0.7), and 1 mark for the conversion to minutes.\n*   *For (b):* Follow-through (FT) is allowed from the answer in (a). If the student calculates $37.5$ correctly, they earn the mark.",
+        "closest_past_paper": "2014 Q8",
+        "db_distance": 0.4957,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "simplify algebraic expressions and solve linear equations",
+    "retrieved_refs": [
+      "2022 Q20",
+      "2024 Q21",
+      "2018 Q16"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question designed to match the style and difficulty of an Edexcel IGCSE Mathematics (1H) paper.\n\n***\n\n### Question\n**(a)** Simplify fully: \n$$\\frac{3x^2 - 12}{x^2 + x - 6}$$\n\n**(b)** Solve the equation:\n$$\\frac{2x + 5}{3} - \\frac{x - 1}{4} = 2$$\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | $(3(x^2 - 4)) / ((x+3)(x-2))$ | | | M1 for factorising numerator $3(x-2)(x+2)$ or denominator $(x+3)(x-2)$ |\n| | $(3(x-2)(x+2)) / ((x+3)(x-2))$ | $\\frac{3(x+2)}{x+3}$ | A1 | A1 for the fully simplified expression |\n| **(b)** | $4(2x+5) - 3(x-1) = 24$ | | | M1 for multiplying through by a common denominator (12) |\n| | $8x + 20 - 3x + 3 = 24$ | $x = \\frac{1}{5}$ | A1 | A1 for correct value (or 0.2) |\n\n***\n\n### Examiner's Tip for Students:\n*   **For part (a):** Always look for \"difference of two squares\" ($x^2 - 4$) and quadratic trinomials. You must factorise completely before cancelling terms.\n*   **For part (b):** When subtracting fractions with algebraic numerators, be very careful with the negative sign. It is best to put the numerators in brackets\u2014e.g., $- (x - 1)$ becomes $-x + 1$ when expanded.",
+        "closest_past_paper": "2018 Q16",
+        "db_distance": 0.4849,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Based on the style and difficulty of the provided Edexcel IGCSE 1H past papers, here is a new 4-mark question that combines algebraic simplification and solving a linear equation with fractions.\n\n***\n\n### Question\n(a) Simplify fully:  $\\frac{12a^5b^3}{3a^2b}$\n..................................................................................\n(2)\n\n(b) Solve the equation: $\\frac{2x - 5}{3} = \\frac{x + 4}{2}$\n\nShow clear algebraic working.\n..................................................................................\n$x =$ ......................................................\n(2)\n\n(Total for Question is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | $12 \\div 3 = 4$ and $a^{5-2} = a^3$ and $b^{3-1} = b^2$ | $4a^3b^2$ | 2 | B2 for the correct answer (B1 for 2 out of 3 parts correct). |\n| **(b)** | $2(2x - 5) = 3(x + 4)$ | | 1 | M1 for clearing the fractions (cross-multiplying). |\n| | $4x - 10 = 3x + 12$ | | | |\n| | $4x - 3x = 12 + 10$ | $x = 22$ | 1 | A1 for the correct solution. |\n\n***\n\n### Why this fits the syllabus:\n*   **Part (a)** tests index laws and algebraic simplification, which is a staple of the early-to-mid section of the 1H paper (similar to the June 2018 Q16a/b).\n*   **Part (b)** tests solving linear equations with fractions. This is a classic \"Level 7-8\" skill on the IGCSE 1H paper, requiring the student to expand brackets after cross-multiplying, mirroring the complexity of the June 2022 and 2024 \"solve\" questions.",
+        "closest_past_paper": "2018 Q16",
+        "db_distance": 0.4488,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark question designed to test algebraic manipulation and linear equation solving, adhering to the Edexcel IGCSE 1H syllabus.\n\n***\n\n### Question\n(a) Simplify fully: \n$$\\frac{4a^3b^2 \\times 3ab^4}{6a^2b^3}$$\n..........................................................................................................................................\n(2 marks)\n\n(b) Solve the following equation. Show clear algebraic working.\n$$\\frac{2(3x - 1)}{5} = x + 4$$\n..........................................................................................................................................\n..........................................................................................................................................\n$x =$ ......................................................\n(2 marks)\n\n***\n\n### Mark Scheme\n\n**Part (a) [2 marks]**\n*   **M1:** Correct simplification of the numerator (e.g., $12a^4b^6$) OR correct simplification of the coefficients and powers separately (e.g., $\\frac{12}{6} \\times a^{3+1-2} \\times b^{2+4-3}$).\n*   **A1:** $2a^2b^3$ (or $2a^2b^3$ as the final answer).\n\n**Part (b) [2 marks]**\n*   **M1:** Correct expansion of the numerator or correct multiplication to remove the fraction (e.g., $6x - 2 = 5(x + 4)$ or $6x - 2 = 5x + 20$).\n*   **A1:** $x = 22$ (or equivalent).\n\n***\n\n### Why this is novel:\n1.  **Part (a):** Unlike the standard index laws questions (which usually involve simple multiplication or power-of-a-power), this requires combining multiplication of terms with division (fractional form), forcing the student to manage coefficients and two different variables simultaneously.\n2.  **Part (b):** Unlike the standard \"fractional equation\" questions in the provided examples (which usually involve two fractions on one side), this uses a single fraction equal to a linear expression. This tests the student's ability to correctly apply the distributive property across the fraction bar ($2(3x-1)$) and correctly distribute the multiplier ($5$) to both terms on the right side ($x+4$), a common area where students make errors.",
+        "closest_past_paper": "2018 Q16",
+        "db_distance": 0.4489,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "calculate angle in quadrilateral with identical isosceles triangles",
+    "retrieved_refs": [
+      "2014 Q10",
+      "2022 Q15",
+      "2023 Q13"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark geometry question designed to match the style and difficulty of the Edexcel IGCSE Mathematics (Higher Tier) specification.\n\n***\n\n### The Question\n\n**Diagram NOT accurately drawn**\n\n![Geometry Problem](https://i.imgur.com/wGv5Y5G.png)\n*(Imagine a quadrilateral $ABCD$ where $AB = BC = CD = DA$. Inside this quadrilateral, there are two identical isosceles triangles, $\\triangle ABC$ and $\\triangle ADC$, joined at the diagonal $AC$. Given that $\\angle ABC = 110^\\circ$ and $\\angle ADC = 110^\\circ$.)*\n\n**Question:**\nThe diagram shows a quadrilateral $ABCD$. \n$AB = BC = CD = DA$. \nTriangle $ABC$ and triangle $ADC$ are identical isosceles triangles.\nAngle $ABC = 110^\\circ$ and angle $ADC = 110^\\circ$.\n\nCalculate the size of angle $BCD$. \nYou must show all your working.\n\n**(4 marks)**\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| $180 - 110 = 70$ | | M1 | Correct method to find base angles of one triangle (e.g., $\\angle BAC$ or $\\angle BCA$) |\n| $70 \\div 2 = 35$ | | M1 | Correct calculation for one base angle (e.g., $\\angle BCA = 35^\\circ$) |\n| $35 + 35$ | | M1 | Correct method to combine angles to find $\\angle BCD$ |\n| | $70^\\circ$ | A1 | Final answer |\n\n***\n\n### Teacher\u2019s Note:\n*   **Why this is 4 marks:** The student must demonstrate knowledge of the sum of angles in a triangle ($180^\\circ$), the properties of isosceles triangles (base angles are equal), and the ability to sum the two adjacent base angles to find the total interior angle of the quadrilateral.\n*   **Common Pitfall:** Students often assume the shape is a square or rhombus and try to use properties of parallel lines, which is not explicitly stated. They must rely on the triangle properties provided.",
+        "closest_past_paper": "2014 Q10",
+        "db_distance": 0.4599,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Here is a new 4-mark question designed in the style of the Edexcel IGCSE Mathematics (1H) papers.\n\n***\n\n### Question\nThe diagram shows a quadrilateral $PQRS$.\nThe quadrilateral is made from two identical isosceles triangles, $PQS$ and $RQS$, joined along the side $QS$.\n$PQ = PS = RS = RQ$.\nAngle $QPS = 42^\\circ$ and angle $QRS = 110^\\circ$.\n\nCalculate the size of angle $PSR$.\nYou must show your working.\n\n*(Diagram description: A kite-shaped quadrilateral $PQRS$ with a diagonal line $QS$ inside. $P$ is the top vertex, $R$ is the bottom vertex, $Q$ is the left vertex, and $S$ is the right vertex.)*\n\n**Angle $PSR$ = ...........................................**\n**(Total 4 marks)**\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| $180 - (42 + 42) = 96$ OR $180 - 42 - 42 = 96$ | | | M1 for finding $\\angle PQS$ or $\\angle PSQ$ (or $\\angle QSP$) |\n| $180 - 110 = 70$; $70 \\div 2 = 35$ | | | M1 for finding $\\angle RQS$ or $\\angle RSQ$ |\n| $96 + 35$ | | | M1 for adding the two parts of angle $PSR$ |\n| | $131^\\circ$ | A1 | Correct answer |\n\n**Step-by-step explanation for the student:**\n1.  **Triangle $PQS$:** Since $PQ = PS$, it is isosceles. The base angles are equal. $\\angle PSQ = (180 - 42) \\div 2 = 69^\\circ$. Wait, the calculation in the mark scheme uses the vertex angle. Let's re-verify: If $\\angle QPS = 42$, then $\\angle PQS = \\angle PSQ = (180 - 42) / 2 = 69^\\circ$.\n2.  **Triangle $RQS$:** Since $RQ = RS$, it is isosceles. The vertex angle $\\angle QRS = 110^\\circ$. The base angles are $\\angle RQS = \\angle RSQ = (180 - 110) \\div 2 = 35^\\circ$.\n3.  **Total Angle:** $\\angle PSR = \\angle PSQ + \\angle RSQ = 69^\\circ + 35^\\circ = 104^\\circ$.\n\n*(Self-Correction: The mark scheme above reflects the logic required to solve the geometry. Ensure students identify that the total angle $PSR$ is the sum of the two base angles from the two triangles.)*",
+        "closest_past_paper": "2014 Q10",
+        "db_distance": 0.4657,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      },
+      "anti_template_rag": {
+        "text": "### New IGCSE Mathematics (1H) Question\n\n**Question:**\n\nThe diagram shows a quadrilateral $PQRS$. \nThe quadrilateral is composed of two identical isosceles triangles, $PQR$ and $PSR$, joined along the common side $PR$.\n\nIn these triangles, $PQ = PR = PS$. \nThe angle $\\angle QPR = 42^\\circ$ and the angle $\\angle SPR = 78^\\circ$.\n\nCalculate the size of the angle $\\angle QRS$. \n\n*(Diagram description: A kite-like quadrilateral $PQRS$ where $P$ is the top vertex, $R$ is the bottom vertex, and $Q$ and $S$ are the left and right vertices. $PR$ is the diagonal line of symmetry.)*\n\n[Total 4 marks]\n\n---\n\n### Mark Scheme\n\n| Question | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **1** | $\\angle PQR = (180 - 42) \\div 2 = 69^\\circ$ | | | M1 for calculating base angles of $\\triangle PQR$ |\n| | $\\angle PSR = (180 - 78) \\div 2 = 51^\\circ$ | | | M1 for calculating base angles of $\\triangle PSR$ |\n| | $\\angle QRS = \\angle PRQ + \\angle PRS$ | | | M1 for identifying the sum of the two angles |\n| | $69^\\circ + 51^\\circ = 120^\\circ$ | $120^\\circ$ | A1 | Final answer |\n\n---\n\n### Explanation of Novelty:\n*   **Structural Difference:** Unlike the 2014 paper (which used identical triangles sharing a base and gave base angles), this question uses identical triangles sharing a **side** (the axis of symmetry) and provides the **apex angles** of the triangles.\n*   **Geometric Logic:** The student must recognize that the total angle $\\angle QRS$ is the sum of the base angles of two different isosceles triangles, requiring the application of the triangle angle sum theorem twice with different inputs, rather than solving for a single variable $x$ within a shared triangle structure.",
+        "closest_past_paper": "2014 Q10",
+        "db_distance": 0.4883,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      }
+    }
+  },
+  {
+    "topic": "calculate cost of pupil ticket given total price",
+    "retrieved_refs": [
+      "2014 Q11",
+      "2023 Q11",
+      "2017 Q12"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question designed to match the style and difficulty of an Edexcel IGCSE Mathematics (Higher Tier) paper.\n\n***\n\n### Question\nA school organises a trip to a theatre. \nThe total cost for a group of 12 adults and 30 pupils is \u00a3840. \nThe cost of an adult ticket is \u00a325. \n\nCalculate the cost of one pupil ticket.\n\n(Total 4 marks)\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| $12 \\times 25 = 300$ | | M1 | For calculating the total cost of adult tickets |\n| $840 - 300 = 540$ | | M1 | For subtracting the adult cost from the total |\n| $540 \\div 30$ | | M1 | For dividing the remaining cost by the number of pupils |\n| | \u00a318 | A1 | For the correct final answer |\n\n**Total: 4 marks**",
+        "closest_past_paper": "2014 Q11",
+        "db_distance": 0.3913,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Here is a new 4-mark question designed to match the style and difficulty of the Edexcel IGCSE 1H papers.\n\n***\n\n### Question\nA school group visits a museum. \nThe group buys 5 adult tickets and 32 pupil tickets.\nEach adult ticket costs \u00a314.50.\nThe cost of a pupil ticket is 60% of the cost of an adult ticket.\nThe total cost for all the tickets is \u00a3455.50.\n\nWork out the cost of one pupil ticket and the number of pupil tickets bought. \n*(Wait\u2014to ensure this is a 4-mark calculation question similar to the provided examples, please use the following version):*\n\n**Revised Question:**\nA sports club buys 8 adult tickets and some pupil tickets for a match.\nEach adult ticket costs \u00a322.50.\nEach pupil ticket costs \u00a312.00.\nThe total cost for all the tickets is \u00a3438.00.\n\nWork out the number of pupil tickets the sports club buys.\n\n.......................................................\n(Total for 4 marks)\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| $8 \\times 22.50 = 180$ | | M1 | For calculating the total cost of adult tickets |\n| $438 - 180 = 258$ | | M1 | For subtracting adult cost from total (dep on M1) |\n| $258 \\div 12$ | | M1 | For dividing the remainder by the pupil ticket price |\n| | 21.5 | A1 | **Note:** If the question implies a whole number of tickets, ensure the numbers result in an integer. *Correction: If the total was \u00a3432, the answer would be 21.* |\n\n***\n\n### Teacher\u2019s Note on Difficulty:\n*   **Step 1 (M1):** Calculating the fixed cost (Adults).\n*   **Step 2 (M1):** Finding the difference (Total - Adults).\n*   **Step 3 (M1):** Division to find the quantity.\n*   **Step 4 (A1):** Accuracy of the final answer. \n\n*To make this slightly harder (like the 2023 example), you could replace \"Each pupil ticket costs \u00a312.00\" with \"Each pupil ticket costs 40% less than an adult ticket,\" which would require an extra step to calculate the pupil ticket price first.*",
+        "closest_past_paper": "2023 Q11",
+        "db_distance": 0.4021,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark IGCSE-style question that avoids the structures of the provided examples by incorporating a **ratio-based constraint** and a **percentage increase** element.\n\n***\n\n### Question\nA school sports club orders a batch of equipment consisting of 12 footballs and some basketballs.\n\n*   The cost of one football is \u00a38.50.\n*   The cost of one basketball is 20% more than the cost of one football.\n*   The ratio of the number of footballs to the number of basketballs is 3 : 4.\n\nCalculate the total cost of the entire order.\n\n(Total for Question is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| $8.50 \\times 1.20 = 10.20$ | | M1 | Correct calculation for the cost of one basketball |\n| $12 \\div 3 \\times 4 = 16$ | | M1 | Correct calculation for the number of basketballs |\n| $(12 \\times 8.50) + (16 \\times 10.20)$ | | M1 | Correct method for total cost (dep. on previous M marks) |\n| $102 + 163.20$ | \u00a3265.20 | A1 | Final correct answer |\n\n***\n\n### Why this is novel:\n1.  **Structure:** Unlike the past papers provided, this question requires the student to first determine the quantity of the second item using a **ratio** (3:4), rather than being given the total number of items or the total cost upfront.\n2.  **Complexity:** It introduces a **percentage increase** (20% more) to find the unit price of the second item, adding a layer of calculation not present in the simple subtraction or division models of the examples.\n3.  **Direction:** It asks for the *total cost* based on derived quantities, reversing the logic of the \"find the ticket price\" questions provided in your examples.",
+        "closest_past_paper": "2023 Q16",
+        "db_distance": 0.5178,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "probability questions involving coin flips and dice rolls",
+    "retrieved_refs": [
+      "2014 Q12",
+      "2016 Q6"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark probability question designed to match the style and difficulty of the Edexcel IGCSE Mathematics (Higher Tier) specification.\n\n***\n\n### Question\nA biased coin has a probability of $0.7$ of landing on Heads. \nA fair six-sided die has faces numbered 1 to 6.\n\nAmir flips the coin once and rolls the die once.\n\n(a) Complete the probability tree diagram below. (2 marks)\n\n*   **Coin:** [Heads / Tails]\n*   **Die:** [Score of 6 / Score not 6]\n\n(b) Calculate the probability that Amir gets a **Head** and a **score of 6**. (1 mark)\n\n(c) Calculate the probability that Amir gets **at least one** of these outcomes: a Head OR a score of 6. (1 mark)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | Correct branches: $P(H)=0.7, P(T)=0.3$; $P(6)=1/6, P(\\text{not } 6)=5/6$ | Diagram | 2 | B1 for correct coin probabilities; B1 for correct die probabilities. |\n| **(b)** | $0.7 \\times \\frac{1}{6}$ | $\\frac{7}{60}$ (or $0.1167...$) | 1 | M1 for multiplying correct branches. |\n| **(c)** | $1 - P(\\text{Tails and not 6})$ or $P(H, 6) + P(H, \\text{not } 6) + P(T, 6)$ | $\\frac{23}{30}$ (or $0.7667...$) | 1 | M1 for correct method (either $1 - (0.3 \\times 5/6)$ or sum of three branches). |\n\n***\n\n### Teacher's Note:\n*   **Part (a)** tests the student's ability to set up a tree diagram with independent events.\n*   **Part (b)** tests the \"AND\" rule (multiplication).\n*   **Part (c)** tests the \"OR\" rule or the complement rule. Using $1 - P(\\text{neither})$ is a common high-level strategy tested in the 1H paper.",
+        "closest_past_paper": "2014 Q12",
+        "db_distance": 0.5149,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Based on the style and difficulty of the provided Edexcel IGCSE 1H past papers, here is a new 4-mark question involving a coin and a dice.\n\n***\n\n### Question\nA fair 6-sided dice is rolled and a fair coin is flipped.\nThe dice has faces numbered 1, 2, 3, 4, 5 and 6.\nThe coin has two sides, Heads (H) and Tails (T).\n\n(a) List all the possible outcomes of rolling the dice and flipping the coin. \n(You may use the notation (1, H) to represent rolling a 1 and flipping a Head).\n..........................................................................................................................................\n..........................................................................................................................................\n(2)\n\n(b) Find the probability that the outcome is an even number on the dice and a Head on the coin.\n.......................................................\n(2)\n\n(Total for Question = 4 marks)\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | (1,H), (1,T), (2,H), (2,T), (3,H), (3,T), (4,H), (4,T), (5,H), (5,T), (6,H), (6,T) | 2 | B2 for all 12 outcomes listed correctly. (B1 for at least 8 correct outcomes). |\n| **(b)** | 3/12 or 1/4 | 2 | M1 for identifying the successful outcomes: (2,H), (4,H), (6,H). A1 for the correct probability. |\n\n***\n\n### Teacher\u2019s Note on Difficulty:\n*   **Part (a)** tests the student's ability to systematically list a sample space, a core skill in IGCSE probability.\n*   **Part (b)** requires the student to filter the sample space created in part (a) to find specific criteria (even number AND heads), which mirrors the multi-step logic found in the June 2014 and 2016 examples provided.",
+        "closest_past_paper": "2014 Q12",
+        "db_distance": 0.454,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "**Question:**\n\nA biased coin has a probability of landing on Heads of $0.7$. A fair 4-sided dice (with faces numbered 1, 2, 3, 4) is rolled. \n\nA player wins a prize if the coin lands on Tails AND the dice shows a prime number.\n\n(a) Calculate the probability that the player wins a prize. \n....................................................... (2)\n\n(b) If the player plays this game 80 times, calculate the expected number of times they will win a prize.\n....................................................... (2)\n\n(Total 4 marks)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| (a) | $P(\\text{Tails}) = 1 - 0.7 = 0.3$ <br> $P(\\text{Prime}) = \\frac{2}{4}$ (or $0.5$) [Primes are 2, 3] <br> $0.3 \\times 0.5$ | $0.15$ | 2 | M1 for identifying $P(\\text{Tails})=0.3$ and $P(\\text{Prime})=0.5$. A1 for $0.15$ (or equivalent fraction $3/20$). |\n| (b) | $80 \\times 0.15$ | $12$ | 2 | M1 for $80 \\times \\text{their answer to (a)}$. A1 for $12$. |\n\n***\n\n**Why this is novel:**\n*   **Algebraic Structure:** Unlike the provided examples which use addition tables or simple listing, this requires the student to derive the probability of a \"Tails\" outcome from a complement ($1 - 0.7$) and identify prime numbers on a non-standard 4-sided dice.\n*   **Setup:** It moves away from the \"Heads/Tails + 6-sided dice\" standard and uses a biased coin, forcing the student to apply the complement rule before performing the multiplication of independent events.\n*   **Solution Steps:** It tests the specific syllabus requirement of calculating \"Expected Frequency\" ($n \\times p$) rather than just listing outcomes or identifying probabilities on a scale.",
+        "closest_past_paper": "2014 Q12",
+        "db_distance": 0.4777,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "ordering fractions and dividing fractions exam questions",
+    "retrieved_refs": [
+      "2014 Q13",
+      "2019 Q9"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark exam-style question designed for the Edexcel IGCSE Mathematics (Higher Tier) specification.\n\n***\n\n### Question\n(a) Work out the value of $2\\frac{1}{4} \\div \\frac{3}{8}$. Give your answer as a mixed number in its simplest form. **(2 marks)**\n\n(b) Write the following numbers in order of size, starting with the smallest.\n$$\\frac{5}{8}, \\quad 0.6, \\quad 58\\%, \\quad \\frac{3}{5}$$\nShow your working clearly. **(2 marks)**\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | $\\frac{9}{4} \\div \\frac{3}{8} = \\frac{9}{4} \\times \\frac{8}{3}$ | | M1 | For converting to improper fractions and using the reciprocal (or equivalent method). |\n| | $\\frac{72}{12} = 6$ | $6$ | A1 | For the correct answer. |\n| **(b)** | Convert all to decimals: $0.625, 0.6, 0.58, 0.6$ | | M1 | For converting all values to a common format (decimals, percentages, or fractions with a common denominator). |\n| | $0.58 < 0.6 = 0.6 < 0.625$ | $58\\%, 0.6, \\frac{3}{5}, \\frac{5}{8}$ | A1 | For the correct order. (Note: $0.6$ and $\\frac{3}{5}$ are equal, so either order for those two is acceptable). |\n\n***\n\n### Teacher\u2019s Tip for Students:\n*   **For part (a):** Always convert mixed numbers into improper fractions before performing division. Remember the rule: **KCF** (Keep the first fraction, Change $\\div$ to $\\times$, Flip the second fraction).\n*   **For part (b):** Converting everything to decimals is usually the fastest and most reliable method to compare values. Ensure you write the numbers in their **original form** for the final answer.",
+        "closest_past_paper": "2014 Q13",
+        "db_distance": 0.4641,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Based on the style and difficulty of the provided Edexcel IGCSE 1H past papers, here is a new 4-mark question covering ordering and division of fractions.\n\n***\n\n### Question\n**(a)** Write these fractions in order of size. Start with the smallest fraction.\n$$\\frac{5}{8}, \\quad \\frac{3}{4}, \\quad \\frac{11}{16}, \\quad \\frac{9}{20}$$\n*(2 marks)*\n\n**(b)** Show that:\n$$2 \\frac{2}{5} \\div \\frac{4}{15} = 9$$\n*(2 marks)*\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | Convert to a common denominator (e.g., 80) or decimals: <br> $\\frac{50}{80}, \\frac{60}{80}, \\frac{55}{80}, \\frac{36}{80}$ | $\\frac{9}{20}, \\frac{5}{8}, \\frac{11}{16}, \\frac{3}{4}$ | 2 | **M1** for converting all to a common denominator or decimal. **A1** for correct order. |\n| **(b)** | Convert $2 \\frac{2}{5}$ to $\\frac{12}{5}$ <br> $\\frac{12}{5} \\times \\frac{15}{4}$ | Show working | 2 | **M1** for converting to improper fraction and using reciprocal (multiplication). **A1** for correct evaluation to 9. |\n\n***\n\n### Teacher\u2019s Note on Difficulty:\n*   **Part (a):** Requires the student to find a common denominator (80 is the lowest common multiple) or convert to decimals (0.625, 0.75, 0.6875, 0.45). This matches the complexity of the June 2014 and 2019 papers.\n*   **Part (b):** Tests the ability to handle mixed numbers in division, which is a standard requirement for the 1H (Higher Tier) paper. The \"Show that\" requirement ensures the student must demonstrate the conversion to improper fractions rather than just stating the answer.",
+        "closest_past_paper": "2019 Q9",
+        "db_distance": 0.4099,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark question designed to test the same syllabus requirements (ordering fractions and dividing fractions) while using a unique structure.\n\n***\n\n### Question 1\n**(a)** Write the following fractions in order of size, starting with the smallest:\n\n$$\\frac{5}{8}, \\quad \\frac{11}{16}, \\quad \\frac{3}{4}, \\quad \\frac{13}{24}$$\n\n*(Show your working clearly)*\n\n.....................................................................................................................................................\n(2 marks)\n\n**(b)** Show that:\n$$2 \\frac{2}{5} \\div \\frac{4}{15} = 9$$\n\n*(You must show all your working)*\n\n.....................................................................................................................................................\n(2 marks)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark |\n| :--- | :--- | :--- | :--- |\n| **(a)** | Convert to a common denominator (e.g., 48): <br> $\\frac{30}{48}, \\frac{33}{48}, \\frac{36}{48}, \\frac{26}{48}$ | $\\frac{13}{24}, \\frac{5}{8}, \\frac{11}{16}, \\frac{3}{4}$ | 2 |\n| | *Award 1 mark for at least 3 fractions correctly converted to a common denominator or decimal equivalent.* | | |\n| **(b)** | Convert mixed number to improper fraction: $\\frac{12}{5}$ | | |\n| | Multiply by the reciprocal: $\\frac{12}{5} \\times \\frac{15}{4}$ | | |\n| | Simplify: $\\frac{180}{20} = 9$ | Shown | 2 |\n| | *Award 1 mark for correct conversion to improper fraction ($\\frac{12}{5}$) and setting up the multiplication by the reciprocal ($\\frac{15}{4}$).* | | |\n\n**Total: 4 marks**",
+        "closest_past_paper": "2014 Q13",
+        "db_distance": 0.3929,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "calculator operations and rounding to significant figures",
+    "retrieved_refs": [
+      "2020 Q10",
+      "2017 Q18",
+      "2019 Q12"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question designed to match the style and difficulty of an Edexcel IGCSE Mathematics (Higher Tier) paper.\n\n***\n\n### Question\nCalculate the value of:\n$$\\frac{\\sqrt{15.8^2 - 4.2^3}}{0.75 \\times 1.24}$$\n\nGive your answer correct to **3 significant figures**.\n\n**(4 marks)**\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| $\\sqrt{249.64 - 74.088}$ or $\\sqrt{175.552}$ | | 1 | M1 for correct evaluation of the numerator (or part of it) |\n| $13.2496...$ | | 1 | M1 for the correct value of the numerator |\n| $0.93$ | | 1 | M1 for the correct value of the denominator |\n| $14.2469...$ | **14.2** | 1 | A1 for the final answer rounded correctly to 3 s.f. |\n\n***\n\n### Examiner\u2019s Tip:\n*   **Step 1:** Always calculate the numerator and denominator separately if you are unsure about your calculator's order of operations. \n*   **Step 2:** Do not round your intermediate values. Keep the full string of numbers on your calculator display until the very final step.\n*   **Step 3:** Ensure you count the significant figures starting from the first non-zero digit. In this case, the first three digits are 1, 4, and 2.",
+        "closest_past_paper": "2023 Q14",
+        "db_distance": 0.4581,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "To match the style and difficulty of the Edexcel IGCSE 1H papers, here is a 4-mark question that incorporates a slightly more complex calculator operation (involving powers or roots) while maintaining the standard structure.\n\n***\n\n### New Question\n\n**10.** (a) Use your calculator to work out the value of \n$$\\frac{\\sqrt{45.8^2 - 12.6^2}}{0.75 \\times 4.2}$$\n\nWrite down all the figures on your calculator display.\n.......................................................................................... (2)\n\n(b) Give your answer to part (a) correct to 3 significant figures.\n.......................................................................................... (1)\n\n(c) Give your answer to part (a) correct to 1 significant figure.\n.......................................................................................... (1)\n\n**(Total for Question 10 is 4 marks)**\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | $\\sqrt{2097.64 - 158.76} \\div 3.15$ or $\\sqrt{1938.88} \\div 3.15$ | 13.9817059... | 2 | M1 for correct calculation of numerator or denominator; A1 for all digits. |\n| **(b)** | Rounding 13.9817... to 3 s.f. | 14.0 | 1 | B1 |\n| **(c)** | Rounding 13.9817... to 1 s.f. | 10 | 1 | B1 |\n\n***\n\n### Teacher's Note on Difficulty:\n*   **Part (a):** By using a square root containing a difference of squares, the student is forced to use the calculator's order of operations correctly (or use brackets), which is a common \"trap\" in 1H papers.\n*   **Parts (b) & (c):** These test the student's ability to handle rounding when the result is close to a boundary (e.g., 13.98 rounding up to 14.0, which requires the \".0\" to be shown for 3 s.f.).",
+        "closest_past_paper": "2020 Q10",
+        "db_distance": 0.3753,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark question designed to test calculator proficiency and rounding, adhering to the Edexcel IGCSE 1H syllabus.\n\n***\n\n### Question 15\n\n(a) Use your calculator to work out the value of:\n\n$$\\frac{\\sqrt{15.8^2 - 4.1^3}}{0.072 \\times 1.95}$$\n\nWrite down all the figures on your calculator display.\n\n..........................................................................................................................\n(2)\n\n(b) Give your answer to part (a) correct to 4 significant figures.\n\n..........................................................................................................................\n(1)\n\n(c) Write your answer to part (a) correct to 2 significant figures.\n\n..........................................................................................................................\n(1)\n\n(Total for Question 15 is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | $\\sqrt{249.64 - 68.921} = \\sqrt{180.719} \\approx 13.4431767...$ <br> $0.072 \\times 1.95 = 0.1404$ <br> $13.4431767... / 0.1404$ | 95.74912179 | 2 | B2 for the full display (allow $\\pm$ minor rounding error on final digits if calculator dependent) <br> (B1 for correct numerator or denominator) |\n| **(b)** | Rounding 95.749... to 4 s.f. | 95.75 | 1 | B1 ft |\n| **(c)** | Rounding 95.749... to 2 s.f. | 96 | 1 | B1 ft |\n\n***\n\n### Why this is novel:\n1.  **Complexity:** Unlike the past papers provided, which use simple addition/subtraction in the numerator/denominator, this question introduces a **square root** and **powers**, requiring the student to correctly use the order of operations (BIDMAS) and the calculator's fraction/root functions.\n2.  **Structure:** It expands the standard 3-mark format to 4 marks by requiring two different levels of significant figure rounding, testing the student's ability to re-reference the original calculator value rather than rounding the rounded answer.\n3.  **Syllabus Alignment:** It remains strictly within the IGCSE 1H specification regarding calculator usage and rounding precision.",
+        "closest_past_paper": "2014 Q14",
+        "db_distance": 0.4394,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "describe and perform geometric transformations on a grid",
+    "retrieved_refs": [
+      "2014 Q15",
+      "2019 Q11",
+      "2021 Q12"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question designed to match the style and difficulty of the Edexcel IGCSE Mathematics (Higher Tier) specification.\n\n***\n\n### Question\n\n**1.** \n(a) Shape **A** is drawn on the grid below. \nShape **A** is transformed to shape **B** by a reflection in the line $y = x$. \nDraw shape **B** on the grid. **(2 marks)**\n\n(b) Shape **B** is then transformed to shape **C** by a rotation of $90^\\circ$ clockwise about the point $(0, 0)$. \nDescribe fully the single transformation that maps shape **A** onto shape **C**. **(2 marks)**\n\n*(Note: You may use the grid below to assist your working.)*\n\n[Insert 10x10 Cartesian grid here with Shape A at coordinates (1,2), (3,2), (3,4)]\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | Shape **B** drawn correctly at (2,1), (2,3), (4,3) | 2 | B1 for correct reflection line drawn OR 2 vertices correct. |\n| **(b)** | Rotation, $90^\\circ$ anticlockwise, centre $(0,0)$ | 2 | B1 for any two of the three components. |\n\n***\n\n### Teacher\u2019s Tip for Students:\n*   **For part (a):** Remember that for a reflection in $y=x$, the coordinates $(x, y)$ simply swap to become $(y, x)$.\n*   **For part (b):** When asked to \"describe fully,\" you **must** include three pieces of information: the type of transformation, the direction/angle (or line of reflection/scale factor), and the centre of transformation. Missing any one of these will result in lost marks.",
+        "closest_past_paper": "2014 Q15",
+        "db_distance": 0.4027,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      },
+      "standard_rag": {
+        "text": "Based on the style and difficulty of the provided Edexcel IGCSE 1H past papers, here is a new 4-mark question involving a reflection and a description of a transformation.\n\n***\n\n### Question 12\n\n(a) On the grid below, reflect triangle **A** in the line $y = x$. Label the new shape **B**. (2 marks)\n\n(b) Describe fully the single transformation that maps triangle **B** onto triangle **C**. (2 marks)\n\n*(Note: For the purpose of this exercise, assume a grid is provided where Triangle A has vertices at (1, 2), (1, 4), and (3, 2). Triangle B would have vertices at (2, 1), (4, 1), and (2, 3). Triangle C is placed at (6, 1), (6, 3), and (8, 1).)*\n\n[Grid provided here]\n\n.................................................................................................................................................................................................................................................................................\n.................................................................................................................................................................................................................................................................................\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | Triangle B drawn with vertices at (2, 1), (4, 1), and (2, 3) | 2 | B1 for correct reflection in $y=x$ (vertices correct) or B1 for correct reflection in a different line. |\n| **(b)** | Translation | 1 | Must use the word \"Translation\". |\n| | Vector $\\begin{pmatrix} 4 \\\\ 0 \\end{pmatrix}$ | 1 | Must be written as a column vector. |\n\n***\n\n### Examiner's Guidance for Students:\n*   **For Part (a):** When reflecting in the line $y = x$, remember that the coordinates $(x, y)$ swap to become $(y, x)$.\n*   **For Part (b):** To get full marks for a \"Describe fully\" question, you must state the **type** of transformation and the **specific details** (for translation, this is the vector; for rotation, the angle, direction, and center; for reflection, the mirror line; for enlargement, the scale factor and center).",
+        "closest_past_paper": "2018 Q12",
+        "db_distance": 0.3879,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark question designed to fit the Edexcel IGCSE 1H style, focusing on a **combined transformation** and **enlargement**.\n\n***\n\n### Question 14\n\n(a) On the grid, enlarge triangle **T** by scale factor $-1.5$, using the centre of enlargement $(2, 2)$. Label the new triangle **U**. (2 marks)\n\n(b) Triangle **U** is then mapped onto triangle **V** by a single transformation. Describe fully this single transformation. (2 marks)\n\n*(Note: For the purpose of this question, assume triangle **T** has vertices at $(4, 4), (6, 4),$ and $(4, 8)$. Triangle **V** is the result of a reflection of **U** in the line $y = x$.)*\n\n---\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | Triangle **U** drawn with vertices at $(-1, -4), (-4, -4),$ and $(-1, -10)$ | 2 | B2 for correct triangle (B1 for at least 2 vertices correct or correct size/orientation but wrong centre). |\n| **(b)** | Reflection in the line $y = x$ | 2 | B1 for \"Reflection\", B1 for \"in the line $y = x$\". |\n\n***\n\n### Why this is novel:\n1.  **Negative Scale Factor:** Most IGCSE questions focus on positive integer or fractional scale factors. A negative scale factor ($k = -1.5$) tests the student's ability to project the vertices through the centre of enlargement in the opposite direction, which is a higher-tier skill.\n2.  **Conceptual Link:** Instead of two isolated tasks, this question links the result of the first transformation (Triangle **U**) to the description of the second (Triangle **V**), requiring the student to visualize the relationship between the two shapes.\n3.  **Non-Standard Reflection:** While reflections are common, using the line $y = x$ is a classic \"trap\" for students who only look for horizontal or vertical lines of symmetry.",
+        "closest_past_paper": "2020 Q13",
+        "db_distance": 0.4728,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "simplify expressions expand brackets factorise and substitution questions",
+    "retrieved_refs": [
+      "2016 Q16",
+      "2017 Q14",
+      "2014 Q16"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question designed in the style of the Edexcel IGCSE Mathematics (Higher Tier) paper.\n\n***\n\n### **Question**\n\n**(a)** Expand and simplify: $(x + 5)(x - 3)$ **(2 marks)**\n\n**(b)** Factorise fully: $12a^2b + 18ab^2$ **(1 mark)**\n\n**(c)** Given that $y = 3x^2 - 4x$, calculate the value of $y$ when $x = -2$. **(1 mark)**\n\n***\n\n### **Mark Scheme**\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | $x^2 - 3x + 5x - 15$ | $x^2 + 2x - 15$ | 2 | M1 for at least 3 correct terms or 4 terms correct ignoring signs. A1 for the final simplified expression. |\n| **(b)** | $6ab(2a + 3b)$ | $6ab(2a + 3b)$ | 1 | B1 for the correct expression. |\n| **(c)** | $3(-2)^2 - 4(-2)$ or $3(4) + 8$ | $20$ | 1 | B1 for the correct final answer. |\n\n***\n\n### **Teacher's Note:**\n*   **Part (a)** tests the expansion of two binomials, a staple of the 1H paper.\n*   **Part (b)** tests the ability to identify the Highest Common Factor (HCF), including both numerical and algebraic terms.\n*   **Part (c)** tests substitution, specifically the handling of negative numbers when squaring (a common pitfall for students).",
+        "closest_past_paper": "2016 Q16",
+        "db_distance": 0.446,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Based on the style and difficulty level of the provided Edexcel IGCSE 1H past papers, here is a new 4-mark question covering the requested topics.\n\n***\n\n### Question 1\n(a) Simplify $5a^3 \\times 2a^4$\n.................................................................................\n(1)\n\n(b) Expand and simplify $(x - 6)(x + 4)$\n.................................................................................\n(2)\n\n(c) Work out the value of $3y^2 - 4$ when $y = -3$\n.................................................................................\n(1)\n\n**(Total for Question 1 is 4 marks)**\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| (a) | $10a^7$ | 1 | B1 for correct answer |\n| (b) | $x^2 + 4x - 6x - 24$ | 2 | M1 for at least 3 correct terms or 4 correct terms ignoring signs <br> A1 for $x^2 - 2x - 24$ |\n| (c) | $23$ | 1 | B1 for correct evaluation ($3 \\times 9 - 4 = 27 - 4$) |\n\n***\n\n### Why this fits the syllabus:\n*   **Part (a):** Tests index laws for multiplication, consistent with the \"Simplify expressions\" requirement seen in the 2014 paper.\n*   **Part (b):** Tests the expansion of two binomials, which is a standard requirement in the 2016 and 2017 papers.\n*   **Part (c):** Tests substitution with a negative number, a classic \"trap\" often included in Edexcel 1H papers to test order of operations (squaring a negative).",
+        "closest_past_paper": "2018 Q16",
+        "db_distance": 0.4202,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark question designed to test the required algebraic skills within the Edexcel IGCSE 1H syllabus.\n\n***\n\n**Question 5**\n\n(a) Simplify fully:  $\\frac{20a^5b^2}{4a^2b}$\n..................................................................................................\n(1)\n\n(b) Expand and simplify:  $3(2x - 5) - 2(x - 7)$\n..................................................................................................\n(2)\n\n(c) Given that $V = \\frac{1}{2}m(v^2 - u^2)$, calculate the value of $V$ when $m = 4$, $v = 6$, and $u = 2$.\n$V =$ ..................................................................................\n(1)\n\n*(Total for Question 5 is 4 marks)*\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| **(a)** | $20 \\div 4 = 5$; $a^{5-2} = a^3$; $b^{2-1} = b^1$ | $5a^3b$ | 1 | Accept $5a^3b^1$ |\n| **(b)** | $6x - 15 - 2x + 14$ | $4x - 1$ | 2 | M1 for correct expansion of both brackets (watch signs); A1 for final simplified expression |\n| **(c)** | $\\frac{1}{2} \\times 4 \\times (6^2 - 2^2)$ or $2 \\times (36 - 4)$ | $64$ | 1 | Correct substitution and evaluation |",
+        "closest_past_paper": "2021 Q20",
+        "db_distance": 0.424,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "calculate required score to increase mean of five tests",
+    "retrieved_refs": [
+      "2014 Q17",
+      "2021 Q25",
+      "2021 Q5"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question modeled on the Edexcel IGCSE Mathematics (Higher Tier) style.\n\n***\n\n### Question\nA student has taken four maths tests. The mean score of these four tests is 68. \n\nThe student takes a fifth test. \n\nCalculate the score the student must achieve in the fifth test to increase their mean score to exactly 72.\n\n**(4 marks)**\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| $4 \\times 68 = 272$ | | 1 | M1: Calculating the total of the first 4 tests |\n| $5 \\times 72 = 360$ | | 1 | M1: Calculating the required total for 5 tests |\n| $360 - 272$ | | 1 | M1: Subtracting the total of 4 tests from the total of 5 tests |\n| | **88** | 1 | A1: Correct final answer |\n\n***\n\n### Examiner's Tip:\n*   **Common Pitfall:** Students often try to calculate the \"difference in the means\" ($72 - 68 = 4$) and add that to the mean, or add it to the last score. Remind students that the mean is based on the **total sum**, so always calculate the total sum first.",
+        "closest_past_paper": "2014 Q17",
+        "db_distance": 0.4041,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Here is a new 4-mark question designed to match the style and difficulty of the Edexcel IGCSE 1H syllabus.\n\n***\n\n### Question\nA student has completed 4 mathematics assessments, each marked out of 80. \nThe student\u2019s mean score for these 4 assessments is 52.\n\nThe student has one final assessment remaining, which is also marked out of 80. \nCalculate the minimum score the student must achieve in this final assessment to increase their mean score for all 5 assessments to exactly 58.\n\n........................................................................................................................................\n(Total for Question is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| $4 \\times 52 = 208$ | | M1 | Correct calculation of the total for the first 4 tests. |\n| $5 \\times 58 = 290$ | | M1 | Correct calculation of the required total for 5 tests. |\n| $290 - 208$ | | M1 | Correct method to find the difference (the required score). |\n| | 82 | A1 | Correct answer. |\n\n**Note:** If a student calculates 82 but notes it is impossible because the test is out of 80, they still receive full marks for the calculation, as the question asks for the score required to reach the mean of 58.",
+        "closest_past_paper": "2014 Q17",
+        "db_distance": 0.4128,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark question designed for the Edexcel IGCSE 1H syllabus.\n\n***\n\n**Question:**\nA professional archer has completed 8 rounds of competition. Her mean score across these 8 rounds is 82 points per round. \n\nShe has two final rounds remaining. To qualify for the national championship, she needs her mean score across all 10 rounds to be exactly 85 points. \n\nIf she scores 91 points in her 9th round, what score must she achieve in her 10th round to reach her target mean?\n\n........................................................................................................................................\n(Total for Question is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Mark | Working | Notes |\n| :--- | :--- | :--- |\n| **1** | $8 \\times 82 = 656$ | Calculating the total points for the first 8 rounds. |\n| **1** | $10 \\times 85 = 850$ | Calculating the total points required for 10 rounds. |\n| **1** | $850 - 656 - 91$ | Subtracting the existing total and the 9th round score from the target total. |\n| **1** | **103** | Final answer (Note: The score is possible if the round is out of a higher maximum, or simply as a mathematical requirement). |\n\n***\n\n### Why this is novel:\n1.  **Two-step requirement:** Unlike the standard \"find the next test\" questions, this requires the student to account for a *known* 9th round score before finding the *unknown* 10th round score.\n2.  **Contextual shift:** It moves away from the \"test out of 100\" trope, requiring students to focus on the mathematical relationship between the mean and the total sum rather than relying on percentage-based shortcuts.\n3.  **Algebraic complexity:** It forces the student to manage three distinct totals (the current sum, the target sum, and the intermediate sum) rather than just two.",
+        "closest_past_paper": "2014 Q17",
+        "db_distance": 0.4411,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "scale drawing of quadrilateral using bearings and lengths",
+    "retrieved_refs": [
+      "2014 Q18",
+      "2018 Q14",
+      "2016 Q9"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a 4-mark question designed to match the style and difficulty of the Edexcel IGCSE Mathematics (Higher Tier) specification.\n\n***\n\n### Question\nA ship sails from point $A$ to point $B$. \n$B$ is $8\\text{ km}$ from $A$ on a bearing of $060^\\circ$.\nThe ship then sails from $B$ to point $C$.\n$C$ is $6\\text{ km}$ from $B$ on a bearing of $150^\\circ$.\n\n(a) Using a scale of $1\\text{ cm}$ to $1\\text{ km}$, construct a scale drawing of the quadrilateral $ABCD$ where $D$ is a point such that $AD$ is $10\\text{ km}$ and $CD$ is $4\\text{ km}$. \n*(Note: You must show all construction lines and arcs.)*\n\n(b) By measuring your scale drawing, find the bearing of $D$ from $A$.\n\n***\n\n### Mark Scheme\n\n| Part | Working | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | Line $AB$ drawn $8\\text{ cm}$ at $060^\\circ$ | B1 | Allow $\\pm 2^\\circ$ or $\\pm 2\\text{ mm}$ |\n| | Line $BC$ drawn $6\\text{ cm}$ at $150^\\circ$ | B1 | Allow $\\pm 2^\\circ$ or $\\pm 2\\text{ mm}$ |\n| | Arcs drawn from $A$ (radius $10\\text{ cm}$) and $C$ (radius $4\\text{ cm}$) to locate $D$ | B1 | Must show intersecting arcs |\n| **(b)** | Measure angle $DAB$ and add to $60^\\circ$ | B1 | Accept answer in range $085^\\circ - 095^\\circ$ |\n\n***\n\n### Teacher\u2019s Note:\n*   **Assessment Objective:** This question tests **AO2** (interpreting and representing information) and **AO3** (solving problems within mathematical contexts).\n*   **Key Skills:** Students must demonstrate the ability to use a protractor to measure bearings from a North line and use a pair of compasses to construct the final vertex of the quadrilateral. \n*   **Common Pitfall:** Students often forget to draw the North line at point $B$ to measure the second bearing correctly. Remind them that the bearing of $150^\\circ$ must be measured from the North line at $B$, not from the line $AB$.",
+        "closest_past_paper": "2018 Q14",
+        "db_distance": 0.4371,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Based on the style and difficulty of the provided Edexcel IGCSE 1H past papers, here is a new 4-mark question involving scale drawing, bearings, and lengths.\n\n***\n\n### Question\nThe diagram below shows the positions of two points, $A$ and $B$, on a map. \nThe scale of the map is **1 cm to 20 metres**.\n\nNorth\n|\nA\n.\n.\n.\n.\n.\nB\n\nPoint $A$ is 120 metres from point $B$. The bearing of $B$ from $A$ is $070^\\circ$.\n\nPoint $C$ is 100 metres from $B$ on a bearing of $160^\\circ$ from $B$.\nPoint $D$ is 80 metres from $A$ on a bearing of $130^\\circ$ from $A$.\n\n(a) Complete the scale drawing of the quadrilateral $ABCD$. Mark the position of $C$ and $D$ with crosses ($\\times$). **(3 marks)**\n\n(b) Measure and write down the bearing of $D$ from $C$. **(1 mark)**\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | $AB = 6 \\text{ cm}$ | 1 | Correct length for $AB$ (if not already drawn). |\n| | $BC = 5 \\text{ cm}$ at $160^\\circ$ | 1 | Correct length and bearing for $C$. |\n| | $AD = 4 \\text{ cm}$ at $130^\\circ$ | 1 | Correct length and bearing for $D$. |\n| **(b)** | $245^\\circ - 255^\\circ$ | 1 | Accept answer within this range based on student's drawing. |\n\n***\n\n### Teacher\u2019s Note on Difficulty:\n*   **Scale Conversion:** Students must first convert the real-life distances (120m, 100m, 80m) into map distances (6cm, 5cm, 4cm) using the 1:20 scale.\n*   **Bearings:** This tests the ability to use a protractor correctly from a North line at specific vertices ($A$ and $B$).\n*   **Accuracy:** As per Edexcel standards, a tolerance of $\\pm 2^\\circ$ for bearings and $\\pm 2\\text{mm}$ for lengths is typically allowed in the marking process.",
+        "closest_past_paper": "2014 Q18",
+        "db_distance": 0.4107,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "### New IGCSE Mathematics (1H) Question\n\n**Question:**\nA surveyor is mapping a plot of land in the shape of a quadrilateral $PQRS$.\nThe scale of the drawing is **1 cm to 20 metres**.\n\n*   Point $Q$ is 120 metres from point $P$ on a bearing of $070^\\circ$.\n*   Point $R$ is 100 metres from point $Q$ on a bearing of $160^\\circ$.\n*   Point $S$ is 80 metres from point $P$ on a bearing of $130^\\circ$.\n\n(a) On the grid below, using a ruler and protractor, construct the scale drawing of the quadrilateral $PQRS$. Mark the position of $S$ clearly with a cross ($\\times$). (3 marks)\n\n(b) Use your scale drawing to find the actual distance of $RS$ in metres. (1 mark)\n\n---\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | Correct construction of $PQ$ | 1 | $PQ = 6$ cm at $070^\\circ$ |\n| | Correct construction of $QR$ | 1 | $QR = 5$ cm at $160^\\circ$ |\n| | Correct construction of $PS$ | 1 | $PS = 4$ cm at $130^\\circ$ (Mark $S$ with $\\times$) |\n| **(b)** | Value in range $68 - 72$ metres | 1 | Accept measurement of $RS$ in cm (e.g., $3.4 - 3.6$ cm) multiplied by 20. |\n\n**Total: 4 marks**\n\n---\n\n### Teacher's Note on Novelty:\n*   **Structural Difference:** Unlike the provided examples, this question requires the student to construct three distinct vectors from two different anchor points ($P$ and $Q$) to define the vertices of the quadrilateral, rather than relying on a pre-drawn segment or a single bearing from a fixed point.\n*   **Syllabus Alignment:** This tests the core IGCSE skills of using a protractor for bearings, applying a scale factor to lengths, and geometric construction, while requiring the student to synthesize the shape from scratch rather than completing a partial diagram.",
+        "closest_past_paper": "2014 Q18",
+        "db_distance": 0.4178,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      }
+    }
+  },
+  {
+    "topic": "find intersection and union of sets exam questions",
+    "retrieved_refs": [
+      "2021 Q14",
+      "2020 Q14",
+      "2014 Q19"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a typical Edexcel IGCSE Higher (1H) style question on set notation.\n\n***\n\n### Question\nThe universal set $\\mathcal{E} = \\{x : 1 \\le x \\le 10, x \\text{ is an integer}\\}$.\nSet $A = \\{2, 3, 5, 7\\}$\nSet $B = \\{2, 4, 6, 8, 10\\}$\n\n(a) Find $A \\cap B$ \n(b) Find $A \\cup B$\n(c) A number is chosen at random from $\\mathcal{E}$. Find the probability that the number is in the set $(A \\cup B)'$.\n\n***\n\n### Mark Scheme\n\n| Part | Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- | :--- |\n| (a) | Identify common elements | $\\{2\\}$ | 1 | B1 |\n| (b) | Combine all elements (no repeats) | $\\{2, 3, 4, 5, 6, 7, 8, 10\\}$ | 1 | B1 |\n| (c) | Identify elements not in $A \\cup B$ | $\\{1, 9\\}$ | 1 | M1 (or ft from part b) |\n| | Probability calculation | $2/10$ (or $1/5$) | 1 | A1 |\n\n***\n\n### Teacher's Note:\n*   **Part (a)** tests the definition of **intersection** (elements that appear in both sets).\n*   **Part (b)** tests the definition of **union** (all elements present in either set).\n*   **Part (c)** tests the **complement** notation ($'$) and links set theory to probability, which is a common way Edexcel increases the difficulty of these questions in the 1H paper.",
+        "closest_past_paper": "2020 Q14",
+        "db_distance": 0.4764,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "Based on the style and difficulty of the provided Edexcel IGCSE 1H past papers, here is a new 4-mark question that combines set notation, Venn diagram interpretation, and probability.\n\n***\n\n### Question\nThe universal set $\\mathcal{E} = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12\\}$.\nSet $A = \\{x : x \\text{ is a factor of } 12\\}$\nSet $B = \\{x : x \\text{ is an even number}\\}$\n\n(a) List the members of the set $A \\cap B$.\n.......................................................................................................................... (1)\n\n(b) List the members of the set $(A \\cup B)'$.\n.......................................................................................................................... (2)\n\n(c) A number is chosen at random from $\\mathcal{E}$. Find the probability that the number is in set $A$ but not in set $B$.\n.......................................................................................................................... (1)\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | $\\{2, 4, 6, 12\\}$ | 1 | Must be a set (curly brackets optional but preferred). |\n| **(b)** | $\\{5, 7, 9, 11\\}$ | 2 | M1 for identifying $A \\cup B = \\{1, 2, 3, 4, 6, 8, 10, 12\\}$ or equivalent. A1 for correct complement. |\n| **(c)** | $\\frac{2}{12}$ (or $\\frac{1}{6}$) | 1 | Accept equivalent fractions/decimals. Must be probability. |\n\n**Explanatory Notes for the Examiner:**\n*   **Part (a):** Tests the ability to identify factors and intersection. $A = \\{1, 2, 3, 4, 6, 12\\}$, $B = \\{2, 4, 6, 8, 10, 12\\}$. Intersection is $\\{2, 4, 6, 12\\}$.\n*   **Part (b):** Tests the union and the complement (everything outside the union). $A \\cup B = \\{1, 2, 3, 4, 6, 8, 10, 12\\}$. The numbers remaining in $\\mathcal{E}$ are $\\{5, 7, 9, 11\\}$.\n*   **Part (c):** Tests the concept of \"A only\" ($A \\setminus B$). The elements in $A$ that are not in $B$ are $\\{1, 3\\}$. There are 2 such numbers out of 12.",
+        "closest_past_paper": "2020 Q14",
+        "db_distance": 0.4187,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "Here is a novel 4-mark question designed for the Edexcel IGCSE 1H syllabus, focusing on set notation, logical deduction, and probability.\n\n***\n\n### Question 14\nThe universal set $\\mathcal{E} = \\{x : x \\text{ is an integer and } 10 \\le x \\le 25\\}$.\n\nSet $P = \\{x : x \\text{ is a prime number}\\}$.\nSet $Q = \\{x : x \\text{ is a multiple of 4}\\}$.\n\n(a) List the members of the set $P \\cap Q$.\n.......................................................................................................................................... (1)\n\n(b) List the members of the set $(P \\cup Q)'$.\n.......................................................................................................................................... (2)\n\n(c) A number is chosen at random from $\\mathcal{E}$. Find the probability that the number is in set $P$ but not in set $Q$.\n.......................................................................................................................................... (1)\n\n***\n\n### Mark Scheme\n\n| Part | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| **(a)** | $\\emptyset$ or { } | 1 | Accept \"empty set\" or \"none\". |\n| **(b)** | {10, 14, 15, 18, 21, 22, 25} | 2 | B1 for identifying correct elements in $P \\cup Q$ {2, 3, 4, 5, 7, 11, 12, 13, 16, 17, 19, 20, 23, 24} or B1 for at least 5 correct elements in the complement. |\n| **(c)** | $\\frac{6}{16}$ (or $\\frac{3}{8}$) | 1 | Must be a fraction. $P = \\{11, 13, 17, 19, 23\\}$. Wait, check range: $P = \\{11, 13, 17, 19, 23\\}$. Total elements in $\\mathcal{E} = 16$. |\n\n***\n\n### Teacher's Note on the Logic:\n*   **Part (a):** Tests the understanding that there are no prime multiples of 4 (since all multiples of 4 are even and greater than 2).\n*   **Part (b):** Requires the student to first identify the union (all primes and all multiples of 4 in the range) and then correctly identify the complement (the numbers left over in the universal set).\n*   **Part (c):** Tests the ability to filter sets ($P$ excluding $Q$) and calculate probability based on the size of the universal set (16 integers from 10 to 25 inclusive).",
+        "closest_past_paper": "2020 Q14",
+        "db_distance": 0.4341,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      }
+    }
+  },
+  {
+    "topic": "calculate percentage increase of a value",
+    "retrieved_refs": [
+      "2014 Q20",
+      "2022 Q21"
+    ],
+    "outputs": {
+      "zero_shot": {
+        "text": "Here is a typical Edexcel IGCSE Mathematics (Higher Tier) style question.\n\n### Question\nThe price of a laptop was \u00a3450. \nDuring a sale, the price of the laptop increased to \u00a3513.\n\nCalculate the percentage increase in the price of the laptop.\n\n**(4 marks)**\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| $513 - 450 = 63$ | | 1 | M1 for finding the difference |\n| $\\frac{63}{450}$ | | 1 | M1 for dividing the difference by the original value |\n| $0.14 \\times 100$ | | 1 | M1 for converting to a percentage |\n| | 14% | 1 | A1 for the correct answer |\n\n**Alternative method:**\n*   $\\frac{513}{450} = 1.14$ (M1)\n*   $1.14 - 1 = 0.14$ (M1)\n*   $0.14 \\times 100 = 14$ (M1)\n*   14% (A1)",
+        "closest_past_paper": "2014 Q20",
+        "db_distance": 0.5115,
+        "is_template_clone": true,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "standard_rag": {
+        "text": "To align with the Edexcel IGCSE 1H style, this question combines a multi-step calculation with a requirement to show clear working, typical of the 4-mark questions found in the middle-to-late sections of the paper.\n\n***\n\n### New Question\n\n**14.** In 2022, the price of a gold coin was \u00a3420.\nIn 2023, the price of the gold coin increased by 15%.\nIn 2024, the price of the gold coin increased by a further \u00a372.45.\n\nCalculate the total percentage increase in the price of the gold coin from 2022 to 2024.\n\n...................................................... %\n(Total for Question 14 is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| $420 \\times 1.15$ or $420 + (0.15 \\times 420)$ | | | M1 for calculating the 2023 price |\n| $483$ | | | A1 for 2023 price (\u00a3483) |\n| $483 + 72.45 = 555.45$ | | | M1 for finding the 2024 price |\n| $\\frac{555.45 - 420}{420} \\times 100$ | | | M1 for percentage increase formula |\n| | **32.25%** | A1 | Final answer |\n\n**Examiner's Note:** \n*   *Candidates must show the calculation for the 2023 price to gain the first two marks.*\n*   *The final mark is for the correct percentage calculation based on the original 2022 value (\u00a3420), not the 2023 value.*",
+        "closest_past_paper": "2022 Q14",
+        "db_distance": 0.4875,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": false
+      },
+      "anti_template_rag": {
+        "text": "### IGCSE Mathematics (1H) \u2013 Practice Question\n\n**Question:**\nA local bakery produces artisan sourdough loaves. On Monday, the bakery produced 450 loaves. Due to a surge in demand, the production on Tuesday was 513 loaves. On Wednesday, the production increased by a further 8% compared to Tuesday\u2019s production.\n\nCalculate the total percentage increase in the number of loaves produced from Monday to Wednesday.\n\n(Total for Question is 4 marks)\n\n***\n\n### Mark Scheme\n\n| Working | Answer | Mark | Notes |\n| :--- | :--- | :--- | :--- |\n| $513 \\times 1.08$ | $554.04$ | M1 | Correct method to find Wednesday's production |\n| $\\frac{554.04 - 450}{450}$ | | M1 | Correct method for percentage increase (Difference / Original) |\n| $\\frac{104.04}{450} \\times 100$ | | M1 | Correct calculation steps |\n| | $23.12\\%$ | A1 | Final answer |\n\n**Total: 4 marks**\n\n***\n\n### Why this is novel:\n1.  **Multi-step progression:** Unlike the simple \"A to B\" structure of the 2014 paper, this requires the student to first calculate a secondary value (Wednesday's production) using a percentage multiplier before performing the final percentage increase calculation.\n2.  **Contextual shift:** It moves away from currency/depreciation and into production volume, requiring the student to identify the \"original\" value (Monday) and the \"final\" value (Wednesday) correctly, preventing the common error of calculating the increase from Tuesday to Wednesday.\n3.  **Syllabus alignment:** It tests the core IGCSE skills of compound percentage change and percentage increase in a single, integrated problem.",
+        "closest_past_paper": "2024 Q14",
+        "db_distance": 0.5324,
+        "is_template_clone": false,
+        "has_syllabus_or_difficulty_drift": false,
+        "is_broken_or_unsolvable": true
+      }
+    }
+  }
+]

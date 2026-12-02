@@ -11,7 +11,7 @@ import hashlib
 import json
 import redis
 
-load_dotenv()   # reads .env locally; on Render the vars are already set
+load_dotenv()   # reads .env locally; on Render    the vars are already set
 
 if not os.getenv("GOOGLE_API_KEY"):
     raise RuntimeError("GOOGLE_API_KEY not set")
@@ -19,6 +19,7 @@ if not os.getenv("GOOGLE_API_KEY"):
 # singleton to avoid rebuilding ChatGoogleGenerativeAI on every call
 _llm = None
 
+#stores the gemini model to be used
 def get_llm():
     global _llm
     if _llm is None:
@@ -80,13 +81,14 @@ def get_reranker():
         from sentence_transformers import CrossEncoder
         _reranker = CrossEncoder("cross-encoder/ms-marco-MiniLM-L-6-v2")
     return _reranker
-
+#opens the chroma vector database on the disl
 def load_vector_store(persist_directory="./chroma_db"):
     """Opens an EXISTING store. Never creates or writes."""
     embeddings = GoogleGenerativeAIEmbeddings(model="models/gemini-embedding-001")
     return Chroma(persist_directory=persist_directory, embedding_function=embeddings)
 
-
+#pulls out the chunks from chroma db and puts them into langchain documents
+#this is required for BM25 to be run in RAM
 def load_all_documents(vector_store):
     stored = vector_store.get()
     return [
@@ -95,28 +97,36 @@ def load_all_documents(vector_store):
     ]
 
 # exlucde mark schemes otherwise they duplicate topic vocabulary and crowd real results
+#combines BM25 key word search and the vector data base search on questions
 def build_hybrid_retriever(vector_store, k=40):
+    #loads all the db chunks
     all_docs = load_all_documents(vector_store)
     questions_only = [
         d for d in all_docs
+        #questions only
         if d.metadata.get("doc_type") == "question_paper"
     ]
     if not questions_only:
         raise RuntimeError("Vector store is empty! Please index exam papers before starting.")
+    #to return top k matches
     bm25 = BM25Retriever.from_documents(questions_only)
     bm25.k = k
+    
     dense = vector_store.as_retriever(
         search_kwargs={"k": k, "filter": {"doc_type": "question_paper"}}
     )
+    #this merges both lists into 40% keywords and 60% semantic meaning
     return EnsembleRetriever(retrievers=[bm25, dense], weights=[0.4, 0.6])
 
-
+#seperates the filters like year and marks from the user query string
 def extract_filters(query):
     filters = {}
     cleaned = query
+    #searhces for a 20xx
     year_match = YEAR_IN_QUERY.search(query)
     if year_match:
         filters["year"] = year_match.group(1)
+        #remoce year from the text so it doesnt effect the vector search
         cleaned = cleaned.replace(year_match.group(0), "")
     marks_match = MARKS_IN_QUERY.search(query)
     if marks_match:
@@ -124,7 +134,7 @@ def extract_filters(query):
         cleaned = cleaned.replace(marks_match.group(0), "")
     return cleaned.strip(), filters
 
-
+#scores and ranks candidate docs using cross encoder and saves the scores
 def rerank_with_scores(query, docs, top_k=10):
     """Returns (doc, score) pairs we need the scores for the refusal check."""
     if not docs:
@@ -195,13 +205,15 @@ TEACHER'S REQUEST: {question}
 
 ANSWER:"""
 
-
+#ai summary for the chunk ids that wre retirned by the seaxj
 def summarise_for_chunks(vector_store, query, chunk_ids):
     if not chunk_ids:
         return ""
+    #fetches the chunks with the given chunk ids
     results = vector_store.get(where={"chunk_id": {"$in": chunk_ids}})
     if not results["documents"]:
         return ""
+    #wraps the chroma chnks into langhchain docs
     docs = [
         Document(page_content=text, metadata=meta)
         for text, meta in zip(results["documents"], results["metadatas"])
@@ -209,7 +221,7 @@ def summarise_for_chunks(vector_store, query, chunk_ids):
     # chroma returns them in arbitrary order - restore the ranking order
     order = {cid: i for i, cid in enumerate(chunk_ids)}
     docs.sort(key=lambda d: order.get(d.metadata.get("chunk_id"), 999))
-
+    #invokes gemini and parses the output, formats the prompt with context + query
     chain = get_llm() | StrOutputParser()
     return chain.invoke(
         ANSWER_PROMPT.format(context=format_context(docs), question=query)

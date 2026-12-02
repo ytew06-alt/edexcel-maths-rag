@@ -5,16 +5,31 @@ env/
 
 # Environment secrets
 .env
-.env.local
+.env.*
+!.env.example
 
-# Python cache
+# Python cache & test artifacts
 __pycache__/
 *.py[cod]
 *$py.class
 *.pytest_cache/
+.coverage
+htmlcov/
 
 # Local configuration
 config.py
+
+# SQLite / Chroma temporary lock files
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+
+# IDE & OS noise
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
 
 # Source exam PDFs (copyrighted / large)
 papers/
